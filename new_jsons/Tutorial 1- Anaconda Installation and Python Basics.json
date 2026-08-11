@@ -1,0 +1,467 @@
+{
+    "chunks": [
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 0.0,
+            "end": 22.64,
+            "text": "Hello all, my name is Krishnanagan, welcome to my YouTube channel. So in this particular playlist, we'll be discussing about Python tutorial. We'll be understanding how Python programming is done because Python is very much necessary for the machine learning, for the deep learning programming stuff. So algorithms that we need to implement, we need to know the basic libraries that we basically"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 22.64,
+            "end": 45.16,
+            "text": "use for implementing machine learning algorithms and for doing the exploratory data analysis. So in this particular playlist, we'll be discussing completely about Python programming language. We'll try to understand the different types of libraries. We'll try to understand how we can work with NumPy in order to work with arrays. We'll try to understand how to read different kind of sources with the help of Pandas library."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 45.16,
+            "end": 66.24,
+            "text": "And we'll also understand some of the basic data structures that are commonly used in Python, like list, dictionary, dupal, sets and many more things. So to begin with, first of all, as I'm going to start this from fresh, like I'm basically starting it from the basic. So first of all, we need to know how to install the Anaconda environment, which is basically"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 66.24,
+            "end": 85.36,
+            "text": "we are going to work with the version of Python 3.7, which is the recent version. So to begin with, in order to install Anaconda, you just go and open a new window. So and you just type Anaconda downloads. Okay. So once you do that, you'll be able to see the first link over here."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 85.36,
+            "end": 108.88,
+            "text": "Just click over here, Anaconda Python or R. And after this, just go to the download section. Once you go to the download section, if you scroll down, all the versions of Python will be available over here. So even you have Mac OS installer Linux installer windows installer, since currently I'm working in Windows, first of all, you have to download the 3.7 version."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 108.88,
+            "end": 125.72,
+            "text": "Okay. So again, there are other versions of Python 2.7, which is the recent most stable version, but we'll try to work in 3.7. And as you know, that within one or two months, you know, the Python support team will be stopped supporting for Python 2.7 version."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 125.72,
+            "end": 145.6,
+            "text": "So guys, if you have any application in 2.7, it is time that you move it to a higher version. So once you download it, I've already installed the Anaconda environment, make sure after you download the CXE file, what do you have to do is that you just have to select all the checkbox that that comes on your way while installing this particular installer. Right."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 145.6,
+            "end": 164.16,
+            "text": "So once you do that, after the installation is done, you know, the main thing is that how we can basically run or how we can basically trigger the Jupyter notebook, spider ID and try to do the execution part. Okay. So for that, what I have to do is that after the installation is done, you just go and"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 164.16,
+            "end": 188.64,
+            "text": "click on the windows section and you'll be seeing something called as an app prompt. What you have to do is that from any folder from any folder that you basically have to run right by default, if you go and type Jupyter notebook, right? Over here, you just type Jupyter notebook. This will in short open the Jupyter notebook tool from the default path where you have"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 188.64,
+            "end": 204.8,
+            "text": "actually installed the Anaconda. Some of the times you'll be storing your files or Jupyter notebooks in different, different drives, right? So in order to do that, suppose I've stored in my D drive, right? I'll just go inside my D drive and I'll just write a Jupyter notebook or let me just show"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 204.8,
+            "end": 228.2,
+            "text": "you one more example where I'm actually completely storing everything inside this particular part. So as soon as I hit this CD and this particular part is there over there. And after this, if I write Jupyter notebook, this will in short trigger the Jupyter notebook tool in short and you will be able to see your path which looks something like this,"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 228.2,
+            "end": 245.07999999999998,
+            "text": "okay? So localhost, it'll just get opened in your default browser. These are all the things that we are basically planning to do. So from here, I will be going over here and explaining the basics of Python and then similarly we'll be continuing the videos and understanding the other stuff in Python that are necessary"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 245.08,
+            "end": 265.2,
+            "text": "to become a data scientist. This tutorial is focused on becoming an industrial expert data scientist, guys. So the Python will be having many videos after this. I'll be discussing about NumPy, Pandas and later on we'll be discussing about functions. We'll be discussing about exceptional handling, classes, objects and many more things."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 265.2,
+            "end": 279.52000000000004,
+            "text": "So make sure you practice this well. And the main key in order to learn Python is that you have to practice. Once you get this, what you have to do is that you can basically start your coding part and here it is. So we'll understand the basics of Python today."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 279.52000000000004,
+            "end": 298.0,
+            "text": "I hope you are pretty much clear with the installation path and it is pretty much simple. I hope. So what we have to do is that in this particular video, we'll be discussing about the various data types in Python, variable, variable assignment, print formatting, okay? Now always remember, guys, whenever you are learning anything new with respect to Python"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 298.0,
+            "end": 310.96,
+            "text": "or with respect to exploratory data analysis, try to do that particular work in Jupyter Notebook. Why I am saying you is that Jupyter Notebook is quite interactive, you know? So it is very much interactive. It is very much good."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 310.96,
+            "end": 324.4,
+            "text": "You will be able to see the syntax. You'll be able to see all the parameters that are required over here. So let us go and see what all things we'll be discussing over here. As I said, that we'll be discussing various data types in Python, variables, variable assignment, print formatting."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 324.4,
+            "end": 341.28,
+            "text": "So as to begin with, there are various data types. As you know, if you have any idea about other programming languages, you have data types like integer, float, you know, and you have double different, different long values and all. But here by default, you will be having three basic data types that you'll most probably"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 341.28,
+            "end": 354.88,
+            "text": "be looking at. Okay. One strings, numbers, floating values and all. So let me just show you how you can basically execute code over here. So if you are very much new to Python, all you have to do is that by default, whenever"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 354.88,
+            "end": 372.64,
+            "text": "you open any notebook file, right, you'll be getting this kind of console application. Jupyter Notebook in short is an interactive console application. This particular thing is basically called as a cell where you can execute your programs. Okay. So I'll just make a cell and show it to you."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 372.64,
+            "end": 387.72,
+            "text": "Suppose and the cell is very much interactive guys, you can also write topics over here. You can, you can basically write a code over here and you can also write different types of comment sections over here. Okay. One, first of all, I'll just go with the comment section in order to write comment section."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 387.72,
+            "end": 406.96,
+            "text": "You just have to put hash and you can basically write one. The other way is that you can also write multiple line comments, which looks like hello, my name is crush. This is basically my comment section. Now, in order to execute this, in order to execute this, okay."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 407.91999999999996,
+            "end": 426.52,
+            "text": "So this is your cell in short. And suppose you want to write some description in order to write some description. Suppose you want to use some headings, right? So why you want to use heading over here? What you have to do is that if you go and see over here, there is something called as code"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 426.52,
+            "end": 438.96,
+            "text": "markdown, NB convert and heading. Okay. Suppose I select markdown and I just write a single hash and I write, so this is my Python tutorial, right? This becomes a heading."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 438.96,
+            "end": 452.47999999999996,
+            "text": "Okay. After that, you want to use a heading, which is quite smaller than this one. So what you can do is then you just have to use double hash and make sure you have a space in between. And I'll just write welcome to Python tutorial."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 452.47999999999996,
+            "end": 468.56,
+            "text": "So this is just some of the things, some of the basic things. I know you know that, but it is always good that we start from something basics. But again, as we go ahead, we'll be discussing a lot of things. Okay. Now, after that, you can also use different types of formatting within this particular"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 468.56,
+            "end": 478.6,
+            "text": "cell box. Let me just show you. So here you go. You just write something like dash. Like suppose today we'll be discussing about the types."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 478.6,
+            "end": 491.48,
+            "text": "So let me just write it down. This is data types. If I executed, you can see that it has become in this particular symbol. Let me just show you some of the fields that you can see over here. Here is basically your file option."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 491.48,
+            "end": 503.40000000000003,
+            "text": "You can open a notebook. You can make a copy. You can save as you can rename as you can also create a checkpoint. The other thing is edit. So anytime you basically have to create a cells, what you can do is that you can just"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 503.40000000000003,
+            "end": 521.24,
+            "text": "press there are two ways. One is through directly clicking on edit, you know, and you can basically see, okay, it's not in edit actually, okay, you can basically delete cells, you can more sell above, you can combine this. But if you go to view or insert, right, in insert cell above when you do a cell will"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 521.24,
+            "end": 542.16,
+            "text": "get created. If you want to do it just by using some, you know, some some shortcuts, and you can press escape over here, and you can just press a, okay, escape plus a for automatically the cells will also get created. This is this is what is the basic functionality and always remember guys, as you know that"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 542.16,
+            "end": 564.0400000000001,
+            "text": "for every programming language, you require a compiler. But this kernel is basically a compiler kind of stuff. Always remember whenever you open a you start a Jupyter notebook, a compiler will always be created and that is named as kernel over here. So always remember, suppose your your Jupyter notebook gets stuck, it is not working properly,"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 564.0400000000001,
+            "end": 585.0400000000001,
+            "text": "just go and restart the kernel. Okay, you just restart or clear output automatically your core, your kernel will get restarted. Let us go ahead and try to understand what is this data type. Now always remember guys, in in Python, see the Python, why Python is very, very easy is that because the syntax is pretty much simple, you can write it down."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 585.0400000000001,
+            "end": 601.24,
+            "text": "The compiler will basically give you a very good explanation about the error that you are basically facing. So these are some of the examples you can see over here I've written one plus one is equal to two four plus five is equal to 24 multiplied by five is equal to four 20 to multiply by 10 is equal to 20."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 601.24,
+            "end": 620.28,
+            "text": "And then divide by two is five 10 modulus two is zero. So all the mathematical operation can be done. This you can just guess and let me know what exactly is this. This is in short is nothing but 10 to the power of two. Now when and always remember guys, since this is just integers, if I create a string, okay,"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 620.28,
+            "end": 641.6,
+            "text": "if I create a string something like this 10 cross. Right, so what will happen if I apply some mathematical operations on a string, in short, this is getting, you know, multiplied by 10 times and that is getting displayed so many times. So these are some of the things that you have to see that suppose you're trying to multiply"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 641.6,
+            "end": 657.4399999999999,
+            "text": "and if there is one data type of string, then definitely there will be some changes in the output. Okay, so this was the simplest example. Now we have one inbuilt function of a Python has a lot of inbuilt function. Some of the input function is something called as type."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 657.4399999999999,
+            "end": 677.12,
+            "text": "If you want to check the data type of any values, right, you can basically use this type function, give the value inside this and you will be getting the type of the data type of this particular variable or the value that is present. So I've written type of one, one is basically my integer. Suppose I write 10.0, if you I see then this is basically my float."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 677.12,
+            "end": 697.6800000000001,
+            "text": "If I write type of hello, which is just my string, again, I'll discuss about string, how to define a string and all. This is basically str. Similarly, if I write type of true, Python has some inbuilt keywords, you know, reserved keywords like true, false, and there are something like end, float, these are reserved"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 697.6800000000001,
+            "end": 710.88,
+            "text": "keywords that are present inside Python. So if I write type of true, you can see that it is basically a Boolean value. Okay, so this is pretty much simple. I hope you understood how to check the data type. You can basically use type for that."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 710.88,
+            "end": 724.12,
+            "text": "And after that, let us move towards strings. Now strings can be defined by either double enclosed quotes or it can also be defined between a single enclosed quotes. Okay, this is one way. This is the another way."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 724.12,
+            "end": 745.28,
+            "text": "But if I just try to see any way, it is basically going to give the type of string. It's very much simple. So let me just show you in the form of double quotes also is showing us a string. Now the main important thing that you need to understand is about variable assignment. Now guys, always remember the variable assignment is basically given by a syntax, which is my"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 745.28,
+            "end": 762.8,
+            "text": "variable name and the value. And one thing, one best thing about the compiler of Python is that remember in other programming languages, we have to give something like int a is equal to 10. Suppose we are writing the program and dot net job or something. At that time, we used to write like this, but in Python, you don't have to write that."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 762.8,
+            "end": 777.0799999999999,
+            "text": "You just can write is equal to 10. The compiler will automatically understand what value this is. Okay, whether it is an integer flow and based on that, the data type will be set for this particular variable. So once I execute it, and if I see type of a, it is basically an integer."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 777.6,
+            "end": 791.44,
+            "text": "And a variable can also be assigned a string. It can be assigned different different data structures, which we'll be discussing as we go ahead. So here I've defined something like Krishna you can see and if I'm executing type of a this is basically string."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 791.44,
+            "end": 810.4,
+            "text": "Now, with the help of variable assignment, I can also perform different types of mathematical operations. So here I have is equal to 10 B is equal to 20. And suppose if I print a multiplied by B print is basically to display it in your output console a divided by B a percentile B."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 810.4,
+            "end": 829.8000000000001,
+            "text": "And again, we can also write complex mathematical operations like you see over here with the help of brackets and simultaneously applying, you know, division multiplication. And this follows a board must rule. I hope everybody remembers board must rule because everybody I think they may have studied this in your school days."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 829.8000000000001,
+            "end": 848.8000000000001,
+            "text": "B is for bracket O is for off D is for division multiplication addition and subtraction. This is the precedence that is basically given. So this is some of the mathematical operation operations and more complex operations can be done when we'll be learning about NumPy, Pandas, different types of more complex operations will be coming ahead."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 848.8000000000001,
+            "end": 873.4799999999999,
+            "text": "Now the next way is that how to make how to print labels or different types of statements. So for that we have already seen print statement and guys whenever you have some inbuilt method, okay, make sure that if you want to see what this inbuilt method basically does, right, you just before the bracket, you just press shift tab and here is all the values that you'll be getting."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 873.4799999999999,
+            "end": 889.76,
+            "text": "Okay, and I'm telling you before the bracket, press shift tab, automatically you'll be getting all the details of this function. So I'm saying you that Jupiter nodule to whenever you're learning for the initial time, make sure that you do everything in the Jupiter notebook because you'll be able to learn a lot of things."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 889.76,
+            "end": 909.04,
+            "text": "You'll be getting all the information regarding it. Okay, I will basically be helping you to get all the information over here. When I write print hello, okay, this is some I'm just writing some statement inside this and it is printing. Now suppose I want some dynamic way of printing some very complex sentences."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 909.04,
+            "end": 929.8399999999999,
+            "text": "How can I do this? Now see, I've created two variables one is first name and one is last name. In the first name I have Christian, the last name I have Naik, right? So here I can write like my first name is I'm opening and closing an empty parenthesis and the last name is empty parenthesis and then I use a dot format."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 929.8399999999999,
+            "end": 949.36,
+            "text": "Okay, inside this dot format, I'll give my two variables one is first underscore name and last underscore name. Now the position that I've given inside this format function will get replaced in this brackets in that way only in that order only. Okay, so here you can see that after I execute this two line, you can see my first name is"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 949.36,
+            "end": 967.8000000000001,
+            "text": "Krish it is getting replaced by this particular brackets and my last name is basically Naik. Okay, so it is getting replaced and this is a very good way of printing any complex statement that you want. Always remember guys, if I convert, if I change the order of this particular statement, then what will happen?"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 967.8000000000001,
+            "end": 995.44,
+            "text": "Can anybody guess is going to get converted with respect to the brackets. So this ordering is very, very important that need to understand. But again, what is, what if I don't have to worry the ordering about this? Okay, so what I can do is that inside these brackets, I will assign some first and last inside this format, I'll just say first is equal to first name last is equal to last"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 995.44,
+            "end": 1004.9200000000001,
+            "text": "name. So any order that I give, suppose I'm trying to give in this particular order, first I'll just give my last. Okay, now what will happen? Just see this."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1004.9200000000001,
+            "end": 1021.8,
+            "text": "Okay, so we have one site executed, even though I have changed the order because of this particular place it is not getting changed. And this is how it is basically execute. You can see that much still my statement is almost safe. This was the basics of Python guys."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1021.8,
+            "end": 1035.76,
+            "text": "I hope you know about the installation part. I hope it is. And currently we are doing with Python 3.7. Okay, this is very much important to understand because it is the newest version. It is always better we try to learn it from the newest version."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1035.76,
+            "end": 1057.0,
+            "text": "Okay, let us go and see some of the more inbuilt functions. Suppose I write length. Length is an inbuilt function in Python. If I write crash, you can see that as soon as I gave a string inside this length function, okay, then I'm basically getting the length of this particular string that I have."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1057.0,
+            "end": 1071.48,
+            "text": "It is basically counting the characters. Okay, and so the output is over here as five. Apart from this, I've already explained you about type. Type actually just to give the data type. Suppose I write something like this 1.0."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1071.48,
+            "end": 1091.48,
+            "text": "It is basically going to give me the float. If I write strings, question, then you can see the string. Suppose I write a list. I know we have still not discussed a list, but just understand that list is a collection of items. So and it can, it need not be the same data type items."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1091.48,
+            "end": 1107.3600000000001,
+            "text": "It can be anything. Here you can see that it is showing is a list. We'll still discussing about list and all the different things that we have basically discussed here. Now, this was all about this particular video. Guys, we'll continue this tutorial in our second tutorial."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1107.3600000000001,
+            "end": 1128.84,
+            "text": "But understand that in this particular tutorial, we understood how to install the Anaconda, you know, Anaconda tool. And in Anaconda tool, you have different, different tools like Jupyter, notebook, you have spider, you have RStudio, you have VS code also. Make sure that while you're installing the Anaconda, you check all the boxes and then,"
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1128.84,
+            "end": 1138.52,
+            "text": "and this particular code will also be given in the GitHub, which can basically retrieve it and you can basically start working on it. And this is just the basics. This is just the starting guys. Okay."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1138.52,
+            "end": 1144.8,
+            "text": "So I hope you like this particular video. I'll come up with the next video. Thank you. Wanted all. See you all in the next video."
+        },
+        {
+            "number": "",
+            "title": "Tutorial 1- Anaconda Installation and Python Basics",
+            "start": 1144.8,
+            "end": 1145.3,
+            "text": "Thank you."
+        }
+    ],
+    "text": " Hello all, my name is Krishnanagan, welcome to my YouTube channel. So in this particular playlist, we'll be discussing about Python tutorial. We'll be understanding how Python programming is done because Python is very much necessary for the machine learning, for the deep learning programming stuff. So algorithms that we need to implement, we need to know the basic libraries that we basically use for implementing machine learning algorithms and for doing the exploratory data analysis. So in this particular playlist, we'll be discussing completely about Python programming language. We'll try to understand the different types of libraries. We'll try to understand how we can work with NumPy in order to work with arrays. We'll try to understand how to read different kind of sources with the help of Pandas library. And we'll also understand some of the basic data structures that are commonly used in Python, like list, dictionary, dupal, sets and many more things. So to begin with, first of all, as I'm going to start this from fresh, like I'm basically starting it from the basic. So first of all, we need to know how to install the Anaconda environment, which is basically we are going to work with the version of Python 3.7, which is the recent version. So to begin with, in order to install Anaconda, you just go and open a new window. So and you just type Anaconda downloads. Okay. So once you do that, you'll be able to see the first link over here. Just click over here, Anaconda Python or R. And after this, just go to the download section. Once you go to the download section, if you scroll down, all the versions of Python will be available over here. So even you have Mac OS installer Linux installer windows installer, since currently I'm working in Windows, first of all, you have to download the 3.7 version. Okay. So again, there are other versions of Python 2.7, which is the recent most stable version, but we'll try to work in 3.7. And as you know, that within one or two months, you know, the Python support team will be stopped supporting for Python 2.7 version. So guys, if you have any application in 2.7, it is time that you move it to a higher version. So once you download it, I've already installed the Anaconda environment, make sure after you download the CXE file, what do you have to do is that you just have to select all the checkbox that that comes on your way while installing this particular installer. Right. So once you do that, after the installation is done, you know, the main thing is that how we can basically run or how we can basically trigger the Jupyter notebook, spider ID and try to do the execution part. Okay. So for that, what I have to do is that after the installation is done, you just go and click on the windows section and you'll be seeing something called as an app prompt. What you have to do is that from any folder from any folder that you basically have to run right by default, if you go and type Jupyter notebook, right? Over here, you just type Jupyter notebook. This will in short open the Jupyter notebook tool from the default path where you have actually installed the Anaconda. Some of the times you'll be storing your files or Jupyter notebooks in different, different drives, right? So in order to do that, suppose I've stored in my D drive, right? I'll just go inside my D drive and I'll just write a Jupyter notebook or let me just show you one more example where I'm actually completely storing everything inside this particular part. So as soon as I hit this CD and this particular part is there over there. And after this, if I write Jupyter notebook, this will in short trigger the Jupyter notebook tool in short and you will be able to see your path which looks something like this, okay? So localhost, it'll just get opened in your default browser. These are all the things that we are basically planning to do. So from here, I will be going over here and explaining the basics of Python and then similarly we'll be continuing the videos and understanding the other stuff in Python that are necessary to become a data scientist. This tutorial is focused on becoming an industrial expert data scientist, guys. So the Python will be having many videos after this. I'll be discussing about NumPy, Pandas and later on we'll be discussing about functions. We'll be discussing about exceptional handling, classes, objects and many more things. So make sure you practice this well. And the main key in order to learn Python is that you have to practice. Once you get this, what you have to do is that you can basically start your coding part and here it is. So we'll understand the basics of Python today. I hope you are pretty much clear with the installation path and it is pretty much simple. I hope. So what we have to do is that in this particular video, we'll be discussing about the various data types in Python, variable, variable assignment, print formatting, okay? Now always remember, guys, whenever you are learning anything new with respect to Python or with respect to exploratory data analysis, try to do that particular work in Jupyter Notebook. Why I am saying you is that Jupyter Notebook is quite interactive, you know? So it is very much interactive. It is very much good. You will be able to see the syntax. You'll be able to see all the parameters that are required over here. So let us go and see what all things we'll be discussing over here. As I said, that we'll be discussing various data types in Python, variables, variable assignment, print formatting. So as to begin with, there are various data types. As you know, if you have any idea about other programming languages, you have data types like integer, float, you know, and you have double different, different long values and all. But here by default, you will be having three basic data types that you'll most probably be looking at. Okay. One strings, numbers, floating values and all. So let me just show you how you can basically execute code over here. So if you are very much new to Python, all you have to do is that by default, whenever you open any notebook file, right, you'll be getting this kind of console application. Jupyter Notebook in short is an interactive console application. This particular thing is basically called as a cell where you can execute your programs. Okay. So I'll just make a cell and show it to you. Suppose and the cell is very much interactive guys, you can also write topics over here. You can, you can basically write a code over here and you can also write different types of comment sections over here. Okay. One, first of all, I'll just go with the comment section in order to write comment section. You just have to put hash and you can basically write one. The other way is that you can also write multiple line comments, which looks like hello, my name is crush. This is basically my comment section. Now, in order to execute this, in order to execute this, okay. So this is your cell in short. And suppose you want to write some description in order to write some description. Suppose you want to use some headings, right? So why you want to use heading over here? What you have to do is that if you go and see over here, there is something called as code markdown, NB convert and heading. Okay. Suppose I select markdown and I just write a single hash and I write, so this is my Python tutorial, right? This becomes a heading. Okay. After that, you want to use a heading, which is quite smaller than this one. So what you can do is then you just have to use double hash and make sure you have a space in between. And I'll just write welcome to Python tutorial. So this is just some of the things, some of the basic things. I know you know that, but it is always good that we start from something basics. But again, as we go ahead, we'll be discussing a lot of things. Okay. Now, after that, you can also use different types of formatting within this particular cell box. Let me just show you. So here you go. You just write something like dash. Like suppose today we'll be discussing about the types. So let me just write it down. This is data types. If I executed, you can see that it has become in this particular symbol. Let me just show you some of the fields that you can see over here. Here is basically your file option. You can open a notebook. You can make a copy. You can save as you can rename as you can also create a checkpoint. The other thing is edit. So anytime you basically have to create a cells, what you can do is that you can just press there are two ways. One is through directly clicking on edit, you know, and you can basically see, okay, it's not in edit actually, okay, you can basically delete cells, you can more sell above, you can combine this. But if you go to view or insert, right, in insert cell above when you do a cell will get created. If you want to do it just by using some, you know, some some shortcuts, and you can press escape over here, and you can just press a, okay, escape plus a for automatically the cells will also get created. This is this is what is the basic functionality and always remember guys, as you know that for every programming language, you require a compiler. But this kernel is basically a compiler kind of stuff. Always remember whenever you open a you start a Jupyter notebook, a compiler will always be created and that is named as kernel over here. So always remember, suppose your your Jupyter notebook gets stuck, it is not working properly, just go and restart the kernel. Okay, you just restart or clear output automatically your core, your kernel will get restarted. Let us go ahead and try to understand what is this data type. Now always remember guys, in in Python, see the Python, why Python is very, very easy is that because the syntax is pretty much simple, you can write it down. The compiler will basically give you a very good explanation about the error that you are basically facing. So these are some of the examples you can see over here I've written one plus one is equal to two four plus five is equal to 24 multiplied by five is equal to four 20 to multiply by 10 is equal to 20. And then divide by two is five 10 modulus two is zero. So all the mathematical operation can be done. This you can just guess and let me know what exactly is this. This is in short is nothing but 10 to the power of two. Now when and always remember guys, since this is just integers, if I create a string, okay, if I create a string something like this 10 cross. Right, so what will happen if I apply some mathematical operations on a string, in short, this is getting, you know, multiplied by 10 times and that is getting displayed so many times. So these are some of the things that you have to see that suppose you're trying to multiply and if there is one data type of string, then definitely there will be some changes in the output. Okay, so this was the simplest example. Now we have one inbuilt function of a Python has a lot of inbuilt function. Some of the input function is something called as type. If you want to check the data type of any values, right, you can basically use this type function, give the value inside this and you will be getting the type of the data type of this particular variable or the value that is present. So I've written type of one, one is basically my integer. Suppose I write 10.0, if you I see then this is basically my float. If I write type of hello, which is just my string, again, I'll discuss about string, how to define a string and all. This is basically str. Similarly, if I write type of true, Python has some inbuilt keywords, you know, reserved keywords like true, false, and there are something like end, float, these are reserved keywords that are present inside Python. So if I write type of true, you can see that it is basically a Boolean value. Okay, so this is pretty much simple. I hope you understood how to check the data type. You can basically use type for that. And after that, let us move towards strings. Now strings can be defined by either double enclosed quotes or it can also be defined between a single enclosed quotes. Okay, this is one way. This is the another way. But if I just try to see any way, it is basically going to give the type of string. It's very much simple. So let me just show you in the form of double quotes also is showing us a string. Now the main important thing that you need to understand is about variable assignment. Now guys, always remember the variable assignment is basically given by a syntax, which is my variable name and the value. And one thing, one best thing about the compiler of Python is that remember in other programming languages, we have to give something like int a is equal to 10. Suppose we are writing the program and dot net job or something. At that time, we used to write like this, but in Python, you don't have to write that. You just can write is equal to 10. The compiler will automatically understand what value this is. Okay, whether it is an integer flow and based on that, the data type will be set for this particular variable. So once I execute it, and if I see type of a, it is basically an integer. And a variable can also be assigned a string. It can be assigned different different data structures, which we'll be discussing as we go ahead. So here I've defined something like Krishna you can see and if I'm executing type of a this is basically string. Now, with the help of variable assignment, I can also perform different types of mathematical operations. So here I have is equal to 10 B is equal to 20. And suppose if I print a multiplied by B print is basically to display it in your output console a divided by B a percentile B. And again, we can also write complex mathematical operations like you see over here with the help of brackets and simultaneously applying, you know, division multiplication. And this follows a board must rule. I hope everybody remembers board must rule because everybody I think they may have studied this in your school days. B is for bracket O is for off D is for division multiplication addition and subtraction. This is the precedence that is basically given. So this is some of the mathematical operation operations and more complex operations can be done when we'll be learning about NumPy, Pandas, different types of more complex operations will be coming ahead. Now the next way is that how to make how to print labels or different types of statements. So for that we have already seen print statement and guys whenever you have some inbuilt method, okay, make sure that if you want to see what this inbuilt method basically does, right, you just before the bracket, you just press shift tab and here is all the values that you'll be getting. Okay, and I'm telling you before the bracket, press shift tab, automatically you'll be getting all the details of this function. So I'm saying you that Jupiter nodule to whenever you're learning for the initial time, make sure that you do everything in the Jupiter notebook because you'll be able to learn a lot of things. You'll be getting all the information regarding it. Okay, I will basically be helping you to get all the information over here. When I write print hello, okay, this is some I'm just writing some statement inside this and it is printing. Now suppose I want some dynamic way of printing some very complex sentences. How can I do this? Now see, I've created two variables one is first name and one is last name. In the first name I have Christian, the last name I have Naik, right? So here I can write like my first name is I'm opening and closing an empty parenthesis and the last name is empty parenthesis and then I use a dot format. Okay, inside this dot format, I'll give my two variables one is first underscore name and last underscore name. Now the position that I've given inside this format function will get replaced in this brackets in that way only in that order only. Okay, so here you can see that after I execute this two line, you can see my first name is Krish it is getting replaced by this particular brackets and my last name is basically Naik. Okay, so it is getting replaced and this is a very good way of printing any complex statement that you want. Always remember guys, if I convert, if I change the order of this particular statement, then what will happen? Can anybody guess is going to get converted with respect to the brackets. So this ordering is very, very important that need to understand. But again, what is, what if I don't have to worry the ordering about this? Okay, so what I can do is that inside these brackets, I will assign some first and last inside this format, I'll just say first is equal to first name last is equal to last name. So any order that I give, suppose I'm trying to give in this particular order, first I'll just give my last. Okay, now what will happen? Just see this. Okay, so we have one site executed, even though I have changed the order because of this particular place it is not getting changed. And this is how it is basically execute. You can see that much still my statement is almost safe. This was the basics of Python guys. I hope you know about the installation part. I hope it is. And currently we are doing with Python 3.7. Okay, this is very much important to understand because it is the newest version. It is always better we try to learn it from the newest version. Okay, let us go and see some of the more inbuilt functions. Suppose I write length. Length is an inbuilt function in Python. If I write crash, you can see that as soon as I gave a string inside this length function, okay, then I'm basically getting the length of this particular string that I have. It is basically counting the characters. Okay, and so the output is over here as five. Apart from this, I've already explained you about type. Type actually just to give the data type. Suppose I write something like this 1.0. It is basically going to give me the float. If I write strings, question, then you can see the string. Suppose I write a list. I know we have still not discussed a list, but just understand that list is a collection of items. So and it can, it need not be the same data type items. It can be anything. Here you can see that it is showing is a list. We'll still discussing about list and all the different things that we have basically discussed here. Now, this was all about this particular video. Guys, we'll continue this tutorial in our second tutorial. But understand that in this particular tutorial, we understood how to install the Anaconda, you know, Anaconda tool. And in Anaconda tool, you have different, different tools like Jupyter, notebook, you have spider, you have RStudio, you have VS code also. Make sure that while you're installing the Anaconda, you check all the boxes and then, and this particular code will also be given in the GitHub, which can basically retrieve it and you can basically start working on it. And this is just the basics. This is just the starting guys. Okay. So I hope you like this particular video. I'll come up with the next video. Thank you. Wanted all. See you all in the next video. Thank you."
+}

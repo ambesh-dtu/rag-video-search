@@ -1,0 +1,1415 @@
+{
+    "chunks": [
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 0.0,
+            "end": 3.6,
+            "text": " Hello all my name is Krishnan and welcome to my YouTube channel."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 3.6,
+            "end": 8.52,
+            "text": " Today we will be continuing the discussion with respect to Python and in today's session"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 8.52,
+            "end": 13.0,
+            "text": " we will be seeing different types of data structures like sets and then we will go ahead"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 13.0,
+            "end": 15.4,
+            "text": " and understand dictionaries."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 15.4,
+            "end": 20.12,
+            "text": " After that we will understand nested dictionary and finally we will see what is tuple."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 20.12,
+            "end": 23.88,
+            "text": " Again guys these data structures are important when you are doing exploratory data analysis"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 23.88,
+            "end": 25.96,
+            "text": " so you should have an idea about it."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 25.96,
+            "end": 30.48,
+            "text": " It is not necessary that you need to know all the inbuilt functions inside this."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 30.48,
+            "end": 34.44,
+            "text": " Definitely Google will be there to help you out but you should know how this particular"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 34.44,
+            "end": 36.120000000000005,
+            "text": " data structure works."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 36.120000000000005,
+            "end": 39.160000000000004,
+            "text": " So to begin with if I want to create a set what is a set?"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 39.160000000000004,
+            "end": 44.2,
+            "text": " A set is an unordered collection data type that is iterable, mutable and has no duplicate"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 44.2,
+            "end": 45.2,
+            "text": " elements."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 45.2,
+            "end": 47.96,
+            "text": " This is one of the most important property guys."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 47.96,
+            "end": 52.0,
+            "text": " Python sets classes represent the mathematical notion of a set."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 52.0,
+            "end": 55.2,
+            "text": " This is based on the data structure known as hash table."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 55.2,
+            "end": 57.84,
+            "text": " I hope you know about hash table."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 57.84,
+            "end": 60.720000000000006,
+            "text": " I think in your engineering days you may have heard about it."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 60.720000000000006,
+            "end": 63.72,
+            "text": " So let us go ahead and try to see that how to create a set."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 63.72,
+            "end": 68.24000000000001,
+            "text": " So in order to create a set guys first of all you can create an empty set by using an"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 68.24000000000001,
+            "end": 74.84,
+            "text": " inbuilt function called a set itself and over here you can see that I am printing this set"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 74.84,
+            "end": 75.84,
+            "text": " underscore variable."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 75.84,
+            "end": 78.28,
+            "text": " It is basically giving me an empty set."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 78.28,
+            "end": 79.28,
+            "text": " What is that type?"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 79.28,
+            "end": 81.28,
+            "text": " Type is basically a set type."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 81.28,
+            "end": 82.28,
+            "text": " Now let me just create."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 82.36,
+            "end": 88.2,
+            "text": " In order to create sets what you have to do is that you have to basically use flower"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 88.2,
+            "end": 89.2,
+            "text": " braces."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 89.2,
+            "end": 94.08,
+            "text": " So suppose I write set underscore where and you just use a flower braces and you can"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 94.08,
+            "end": 95.96000000000001,
+            "text": " provide any elements over here."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 95.96000000000001,
+            "end": 99.96000000000001,
+            "text": " So suppose I write 1, 2, 3, 4."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 99.96000000000001,
+            "end": 105.24000000000001,
+            "text": " Now over here I know this is other than my sets of elements of integer values."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 105.24000000000001,
+            "end": 110.96000000000001,
+            "text": " Suppose if I write 3 once again, if I execute it and if I try to see what this variable"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 110.96,
+            "end": 116.03999999999999,
+            "text": " is set underscore where now you will be seeing that even though I have declared 5 numbers"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 116.03999999999999,
+            "end": 117.55999999999999,
+            "text": " I just have 4 numbers."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 117.55999999999999,
+            "end": 123.0,
+            "text": " The reason is that as I said earlier that it does not have any duplicate elements."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 123.0,
+            "end": 128.72,
+            "text": " So whatever duplicate elements is present it will be just taken as one element."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 128.72,
+            "end": 130.16,
+            "text": " Let us see another example."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 130.16,
+            "end": 136.56,
+            "text": " In this particular set I have written movies like Avengers, Iron Man, Hitman and I am basically"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 136.56,
+            "end": 139.51999999999998,
+            "text": " printing set underscore where and this is the type."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 139.52,
+            "end": 145.0,
+            "text": " You can see that that type is set and over here I have Iron Man, Avengers and Hitman."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 145.0,
+            "end": 148.60000000000002,
+            "text": " Now let us see some more inbuilt functions of set."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 148.60000000000002,
+            "end": 154.48000000000002,
+            "text": " Now inbuilt function of set first of all always remember before learning any inbuilt function"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 154.48000000000002,
+            "end": 160.32000000000002,
+            "text": " see that how you can basically retrieve, how you can basically see the elements in the"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 160.32000000000002,
+            "end": 163.56,
+            "text": " set and again this is basically called as indexing."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 163.56,
+            "end": 167.24,
+            "text": " I will write it as indexing again."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 167.24,
+            "end": 174.60000000000002,
+            "text": " If I write set of where of 0 it does not support indexing always remember that set does not"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 174.60000000000002,
+            "end": 176.08,
+            "text": " support indexing."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 176.08,
+            "end": 185.12,
+            "text": " So instead if I write set of Avengers so this is not suscriptable also."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 185.12,
+            "end": 188.56,
+            "text": " So you cannot find out indexing in sets."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 188.56,
+            "end": 192.60000000000002,
+            "text": " If you want to retrieve the elements there will be different ways of retrieving it which"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 192.60000000000002,
+            "end": 193.60000000000002,
+            "text": " I will be showing you."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 193.60000000000002,
+            "end": 195.8,
+            "text": " So you do not have any indexing things."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 195.8,
+            "end": 199.52,
+            "text": " So if I want to add elements inside this set there will be an inbuilt function called"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 199.52,
+            "end": 200.52,
+            "text": " as add function."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 200.52,
+            "end": 204.04000000000002,
+            "text": " Here you will be adding the elements like hulk."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 204.04000000000002,
+            "end": 209.64000000000001,
+            "text": " Suppose I add hulk then if I see my set underscore where I can see that the hulk is basically"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 209.64000000000001,
+            "end": 210.64000000000001,
+            "text": " added."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 210.64000000000001,
+            "end": 215.12,
+            "text": " So let me just execute this line because I am just playing with the movies inside this"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 215.12,
+            "end": 218.32000000000002,
+            "text": " particular set so let me add hulk and here it is."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 218.32000000000002,
+            "end": 222.8,
+            "text": " Now apart from this let us go and see some more inbuilt function inside sets what are"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 222.8,
+            "end": 223.8,
+            "text": " there."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 223.8,
+            "end": 228.88000000000002,
+            "text": " So if I write set underscore where dot tab you can see that there are a lot of functions"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 228.88000000000002,
+            "end": 234.48000000000002,
+            "text": " like add, copy, difference, difference, update, discard, intersection, intersection, update."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 234.48000000000002,
+            "end": 239.68,
+            "text": " I hope you have heard of intersection and intersection update in maths if you have learned about"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 239.68,
+            "end": 245.60000000000002,
+            "text": " sets you can basically find out you can do an union you can do an intersection in sets"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 245.60000000000002,
+            "end": 248.56,
+            "text": " you can also do you can also find out difference between a set."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 248.56,
+            "end": 249.96,
+            "text": " So how to do all those things."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 249.96,
+            "end": 251.36,
+            "text": " So let us take an example."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 251.36,
+            "end": 256.08000000000004,
+            "text": " Suppose I have in my set one Avengers Iron Man and Hitman in my set two I have Avengers"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 256.08000000000004,
+            "end": 258.28000000000003,
+            "text": " Iron Man, Hitman and Hulk."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 258.28000000000003,
+            "end": 263.76,
+            "text": " Now if I find out a difference difference basically means that all the common elements"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 263.76,
+            "end": 265.64,
+            "text": " between these sets will get removed."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 265.64,
+            "end": 270.40000000000003,
+            "text": " So suppose if I write set two dot difference of set one that basically means set from set"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 270.40000000000003,
+            "end": 274.6,
+            "text": " to I am removing all the elements that are present in set one."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 274.6,
+            "end": 279.08000000000004,
+            "text": " From here I will remove these three elements because you can see that these three are basically"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 279.08,
+            "end": 283.56,
+            "text": " common in both the sets only the remaining thing that will be remaining is the Hulk."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 283.56,
+            "end": 291.0,
+            "text": " Now here you can see when I do dot difference it is not an update on set two that basically"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 291.0,
+            "end": 298.36,
+            "text": " means if I if I go and see my set two again I will basically be finding all the elements"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 298.36,
+            "end": 303.15999999999997,
+            "text": " like that but after this difference I need to update these values in my set two."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 303.28000000000003,
+            "end": 309.88000000000005,
+            "text": " So for that I have an inbuilt function called as dot difference underscore update and when"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 309.88000000000005,
+            "end": 313.64000000000004,
+            "text": " I do this and if I see my print set two it is basically getting up and down."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 313.64000000000004,
+            "end": 317.04,
+            "text": " Now not only this guys they are lot of things."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 317.04,
+            "end": 318.84000000000003,
+            "text": " They are something called an intersection."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 318.84000000000003,
+            "end": 322.0,
+            "text": " So let me execute this and let me just go below."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 322.0,
+            "end": 328.76000000000005,
+            "text": " So here if I write set two dot intersection of set two."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 328.76000000000005,
+            "end": 332.40000000000003,
+            "text": " If I execute it here you can see that which are the common elements only that will be"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 332.4,
+            "end": 337.08,
+            "text": " getting displayed but again it should be an update operation so what I can do is that"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 337.08,
+            "end": 340.08,
+            "text": " I can basically write underscore update."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 340.08,
+            "end": 346.4,
+            "text": " Once I execute this this is got fixed and here it is you can basically see my set two"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 346.4,
+            "end": 349.67999999999995,
+            "text": " which is basically giving Avengers, Hitman and Iron Man."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 349.67999999999995,
+            "end": 352.59999999999997,
+            "text": " And this is the intersection that you need to understand."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 352.59999999999997,
+            "end": 358.0,
+            "text": " Now this was all about sets I would please suggest you go and see other inbuilt function"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 358.0,
+            "end": 361.88,
+            "text": " again you need not remember it Google is always there to help you out."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 362.36,
+            "end": 365.4,
+            "text": " Let us go ahead and try to see about dictionary."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 365.4,
+            "end": 372.76,
+            "text": " Now dictionary is a collection which is unordered and it is basically changeable it can be indexed."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 372.76,
+            "end": 375.64,
+            "text": " In short it has key value pairs."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 375.64,
+            "end": 380.71999999999997,
+            "text": " So in order to define a dictionary you just have to use empty braces."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 380.71999999999997,
+            "end": 386.48,
+            "text": " Now I have already told you in sets also use this kind of braces but inside this you have"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 386.48,
+            "end": 390.6,
+            "text": " variables you have items assigned over there you have some items."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 390.64000000000004,
+            "end": 397.32000000000005,
+            "text": " Whereas in dictionary what you do is that you do not put items like this instead you"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 397.32000000000005,
+            "end": 403.6,
+            "text": " will be putting the items somewhere like this like a key value pairs like car1 is equal"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 403.6,
+            "end": 409.28000000000003,
+            "text": " to Audi, car2 is equal to BMW, car3 is colon is equal to Mercedes Benz."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 409.28000000000003,
+            "end": 413.76000000000005,
+            "text": " Now one thing observe in this case when you are writing dictionary over here and you are"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 413.76000000000005,
+            "end": 417.16,
+            "text": " seeing type of dictionary is this right."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 417.20000000000005,
+            "end": 423.68,
+            "text": " So suppose I create one more variable which looks like set underscore example and inside"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 423.68,
+            "end": 427.72,
+            "text": " this suppose I use the same curly braces and I am giving the element."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 427.72,
+            "end": 433.84000000000003,
+            "text": " So if I go and see the type of this set underscore X I go and see the type of this set underscore"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 433.84000000000003,
+            "end": 439.12,
+            "text": " X EX so you can see that it is basically a set."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 439.12,
+            "end": 444.20000000000005,
+            "text": " So that is the basic difference in dictionary you have key value pairs whereas in set you"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 444.20000000000005,
+            "end": 446.6,
+            "text": " just provide an element."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 446.6,
+            "end": 451.24,
+            "text": " Now after this what we do is that we will be creating a dictionary and this is a manual"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 451.24,
+            "end": 453.08000000000004,
+            "text": " way of creating dictionaries."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 453.08000000000004,
+            "end": 457.24,
+            "text": " You also have an inbuilt function called as dict."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 457.24,
+            "end": 460.16,
+            "text": " So if you see over here I will give you an example."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 460.16,
+            "end": 468.12,
+            "text": " So if I write type of here you can see that it is a dictionary by this you are basically"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 468.12,
+            "end": 471.28000000000003,
+            "text": " creating an empty dictionary."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 471.28,
+            "end": 476.15999999999997,
+            "text": " So here I have manually added some elements with key and value pairs inside the dictionary"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 476.15999999999997,
+            "end": 480.64,
+            "text": " and the type of my underscore dict is basically dictionary itself."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 480.64,
+            "end": 485.71999999999997,
+            "text": " This always remember any data structures you want to learn make sure that first of all"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 485.71999999999997,
+            "end": 489.59999999999997,
+            "text": " you try to find out whether it is indexing whether you can basically retrieve the data"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 489.59999999999997,
+            "end": 493.52,
+            "text": " from that particular data structure with the help of indexing."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 493.52,
+            "end": 499.64,
+            "text": " In this case also you will be using indexing but here remember that the indexing will not"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 499.64,
+            "end": 505.8,
+            "text": " be an index number like 0, 1, 2, 3 instead the indexing number will be your key names."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 505.8,
+            "end": 509.4,
+            "text": " So you have key names like car 1, car 2 and car 3."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 509.4,
+            "end": 516.96,
+            "text": " So when I write my underscore dict of car 1 which is my key value so once I execute"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 516.96,
+            "end": 520.28,
+            "text": " it you can see that first of all let me just execute this."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 520.28,
+            "end": 525.08,
+            "text": " If you see over here you can see that I am able to find out odd because this is the key"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 525.08,
+            "end": 528.48,
+            "text": " and car 1 is the key and odd is basically the value."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 529.32,
+            "end": 532.52,
+            "text": " Now similarly what we can do is that we can also write for loops."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 532.52,
+            "end": 535.48,
+            "text": " So we can find out for loops for additionaries."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 535.48,
+            "end": 539.04,
+            "text": " So I will write for x in my dictionary print x."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 539.04,
+            "end": 545.88,
+            "text": " So my dictionary by default when I am retrieving this value from here it is basically iterating"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 545.88,
+            "end": 547.72,
+            "text": " through the keys."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 547.72,
+            "end": 552.6800000000001,
+            "text": " So when I do print x I am able to find out car 1, car 2 and car 3 which are my keys over"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 552.6800000000001,
+            "end": 553.6800000000001,
+            "text": " here you can see."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 553.88,
+            "end": 559.16,
+            "text": " This is my key value pairs and from this these all are my keys car 1, car 2 and car 3."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 559.16,
+            "end": 564.68,
+            "text": " Now similarly what I will do is that let me see some more examples."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 564.68,
+            "end": 568.0799999999999,
+            "text": " Now here I have actually traversed towards the keys."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 568.0799999999999,
+            "end": 574.0,
+            "text": " Now here I will actually traverse towards to I mean through my values."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 574.0,
+            "end": 578.88,
+            "text": " So over here you can see that for x in my dictionary dot values values are nothing but"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 578.88,
+            "end": 581.24,
+            "text": " all the values of this key pairs."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 581.24,
+            "end": 585.24,
+            "text": " All the values like odd, e, b, m, w, Mercedes Benz."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 585.24,
+            "end": 589.0,
+            "text": " So when I traverse through this and if I write print x you can see that I am getting printed"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 589.0,
+            "end": 592.0,
+            "text": " as odd, e, b, m, w and Mercedes Benz."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 592.0,
+            "end": 594.72,
+            "text": " Similarly you can traverse through both key and value pairs."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 594.72,
+            "end": 598.8,
+            "text": " For that I have to use something called as dictionary dot items."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 598.8,
+            "end": 603.64,
+            "text": " In items you will basically be getting both key and the value name."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 603.64,
+            "end": 605.8,
+            "text": " So this is how it is getting displayed."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 605.8,
+            "end": 611.1999999999999,
+            "text": " We can also even update the key name with something else."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 611.1999999999999,
+            "end": 612.1999999999999,
+            "text": " So here it is."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 612.1999999999999,
+            "end": 613.8,
+            "text": " Here you can basically write see this."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 613.8,
+            "end": 616.8,
+            "text": " My underscore dictionary is called of car 4."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 616.8,
+            "end": 621.88,
+            "text": " So car 4 is basically my key which has not been written yet."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 621.88,
+            "end": 626.56,
+            "text": " But if I want to add a new key what I will do is that I will write my underscore dictionary"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 626.56,
+            "end": 629.0,
+            "text": " car of 4 is equal to odd e 2.0."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 629.0,
+            "end": 630.68,
+            "text": " So this is my new car name."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 630.68,
+            "end": 635.0799999999999,
+            "text": " Now if I execute this and if I see my dictionary here a new element is getting added."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 636.4799999999999,
+            "end": 638.4799999999999,
+            "text": " Now one more thing after this."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 638.4799999999999,
+            "end": 647.7199999999999,
+            "text": " Suppose I add and I write the same key name like car 1."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 647.7199999999999,
+            "end": 652.5999999999999,
+            "text": " Suppose my same key name is car 1 and here I will basically be saying that is equal to"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 652.5999999999999,
+            "end": 653.5999999999999,
+            "text": " a Maruti."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 653.5999999999999,
+            "end": 656.12,
+            "text": " I will just give another car."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 656.12,
+            "end": 657.3199999999999,
+            "text": " What will happen?"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 657.3199999999999,
+            "end": 660.3199999999999,
+            "text": " So see guys keys is getting repeated over here."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 660.32,
+            "end": 667.96,
+            "text": " So if I go and see my underscore dictionary, my underscore dictionary, what it will be?"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 667.96,
+            "end": 672.84,
+            "text": " You can see that this key value got replaced to Maruti."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 672.84,
+            "end": 678.2,
+            "text": " So the previous key value, the value that was present that has got overrated."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 678.2,
+            "end": 679.2,
+            "text": " Always remember that."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 679.2,
+            "end": 684.9200000000001,
+            "text": " So whenever you append with the same key some values that will get overrated over here."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 684.9200000000001,
+            "end": 689.5600000000001,
+            "text": " This is the basic understanding of the indexing in dictionaries."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 689.8,
+            "end": 694.92,
+            "text": " Remember guys most of the data sources that you will be using like MongoDB after you are"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 694.92,
+            "end": 701.4,
+            "text": " loading some JSON data, you have to convert that into dictionaries because in MongoDB"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 701.4,
+            "end": 704.2399999999999,
+            "text": " most of your data is actually stored in key value pairs."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 704.2399999999999,
+            "end": 709.64,
+            "text": " So it is very necessary that you understand these all operations with respect to dictionaries."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 709.64,
+            "end": 713.56,
+            "text": " Now the next thing is that I will try to understand what is nested dictionary."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 713.56,
+            "end": 719.1199999999999,
+            "text": " Now here you can see that my car 1 model I have basically given like a key value pair."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 719.16,
+            "end": 722.0,
+            "text": " This is my model name and this is my year."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 722.0,
+            "end": 724.48,
+            "text": " Model name and year, model name and year."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 724.48,
+            "end": 728.84,
+            "text": " Now what I am doing is that I am manually creating and I am saying that car 1 has this"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 728.84,
+            "end": 734.16,
+            "text": " model, car 2 has this model, car 3 has this model."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 734.16,
+            "end": 737.2,
+            "text": " Now when I do this, when I do this, what is happening?"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 737.2,
+            "end": 742.0,
+            "text": " This car type is basically becoming a dictionary and in this dictionary it is basically a nested"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 742.0,
+            "end": 746.84,
+            "text": " dictionary because this is my first key name, inside this I have another key and this is"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 746.88,
+            "end": 753.2800000000001,
+            "text": " finally my value and we should also know how to do the indexing to retrieve the value."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 753.2800000000001,
+            "end": 759.8000000000001,
+            "text": " Suppose I want to get this particular value 1960, okay, Mercedes 1960, I want this particular"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 759.8000000000001,
+            "end": 761.6800000000001,
+            "text": " value so how do I retrieve it?"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 761.6800000000001,
+            "end": 765.2,
+            "text": " So again we will be using indexing, so for using the indexing first of all I will go"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 765.2,
+            "end": 768.2,
+            "text": " and capture this key value called as car 1."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 768.2,
+            "end": 769.48,
+            "text": " So let me just write it down."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 769.48,
+            "end": 774.48,
+            "text": " I am printing it car underscore type of car 1, so based on this key value this will be"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 774.48,
+            "end": 777.36,
+            "text": " my value, the whole value will be this."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 777.36,
+            "end": 782.88,
+            "text": " But after this I want this 1960 as my value, so after that I will apply one more indexing"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 782.88,
+            "end": 788.36,
+            "text": " where I will give another key which is Mercedes and here I am getting it as 1960."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 788.36,
+            "end": 793.32,
+            "text": " Similarly any nested dictionary, let it be how deep the nested dictionary may be, you"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 793.32,
+            "end": 798.6,
+            "text": " will be able to just easily retrieve all the values with the help of indexing, that is"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 798.6,
+            "end": 801.04,
+            "text": " most important thing to understand."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 801.04,
+            "end": 805.7199999999999,
+            "text": " Now similarly this was about dictionaries, I hope you got it guys, again there are lot"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 805.7199999999999,
+            "end": 810.92,
+            "text": " of inbuilt functions inside dictionaries which you can basically, again you need not remember"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 810.92,
+            "end": 818.24,
+            "text": " it guys, only understand indexing is the most important thing that you should know how indexing"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 818.24,
+            "end": 823.5999999999999,
+            "text": " works, apart from that Google will always be there to help you out for different inbuilt"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 823.5999999999999,
+            "end": 824.5999999999999,
+            "text": " functions."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 824.5999999999999,
+            "end": 827.52,
+            "text": " Now let us go and understand tuples."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 827.52,
+            "end": 834.96,
+            "text": " Now tuple is another very important thing guys, understand tuple is not mutable, once"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 834.96,
+            "end": 841.4,
+            "text": " you have actually defined a tuple you cannot change the elements of a tuple, okay."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 841.4,
+            "end": 845.04,
+            "text": " So in this particular first statement if you want to create an empty tuple you are basically"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 845.04,
+            "end": 849.3199999999999,
+            "text": " doing this and suppose I have defined one tuple over here, okay."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 849.3199999999999,
+            "end": 853.8,
+            "text": " So this is Krish, Nkur and John and remember whenever you want to define a tuple you have"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 853.8,
+            "end": 857.7199999999999,
+            "text": " to use round places, okay, round opening and closing places."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 857.7199999999999,
+            "end": 862.24,
+            "text": " So here it is my tuple, if you want to and again as I said you any data structures you"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 862.24,
+            "end": 865.3199999999999,
+            "text": " want to learn go and see that how an indexing works for this."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 865.3199999999999,
+            "end": 869.5999999999999,
+            "text": " So I am saying my tuple of zero it is basically showing us Krish, okay."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 869.5999999999999,
+            "end": 875.12,
+            "text": " Now understand what I told is that if I try to replace this value with something else,"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 875.12,
+            "end": 879.64,
+            "text": " like I will write naik and that time it will give me an error saying that tuple does not"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 879.64,
+            "end": 881.7199999999999,
+            "text": " support item assignment."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 881.72,
+            "end": 886.84,
+            "text": " Remember guys this is very important, this item name cannot be changed, the whole item"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 886.84,
+            "end": 893.52,
+            "text": " can be changed, what I mean is that if I write like this and if I replace this whole tuple"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 893.52,
+            "end": 895.72,
+            "text": " with something else, okay."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 895.72,
+            "end": 899.84,
+            "text": " So I will say hello world, okay."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 899.84,
+            "end": 906.08,
+            "text": " This will get replaced but the elements won't get replaced, the elements won't get replaced,"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 906.08,
+            "end": 908.88,
+            "text": " you cannot support an item assignment, okay."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 908.88,
+            "end": 913.0,
+            "text": " You can completely change the whole list but not a single element, okay."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 913.0,
+            "end": 916.56,
+            "text": " So usually tuples you may be considering where it will be used."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 916.56,
+            "end": 921.48,
+            "text": " Guys remember tuple will basically be used in such programs, in such application where"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 921.48,
+            "end": 925.36,
+            "text": " the definition of an item is required just for one time, okay."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 925.36,
+            "end": 931.76,
+            "text": " You cannot perform any operations on it, you can only replace that whole tuple in short."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 931.76,
+            "end": 936.08,
+            "text": " And by this you just have to invent function, one is the count, this will basically see"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 936.08,
+            "end": 940.6,
+            "text": " that how many times crush is present, whatever name or whatever item you are basically writing."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 940.6,
+            "end": 945.5600000000001,
+            "text": " Similarly in index it will just give you the index number of that particular tuple element."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 945.5600000000001,
+            "end": 951.72,
+            "text": " So this was all about this video about dictionary, tuple, nested dictionary and sets."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 951.72,
+            "end": 956.2800000000001,
+            "text": " I hope you like this guys, again you need to practice, again this material is basically"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 956.2800000000001,
+            "end": 957.8000000000001,
+            "text": " given in the GitHub."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 957.8000000000001,
+            "end": 961.08,
+            "text": " So I will see you all in the next video, it's something more interesting and I will continue"
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 961.08,
+            "end": 962.08,
+            "text": " the topic there itself."
+        },
+        {
+            "title": "Tutorial 3- Python Sets, Dictionaries and Tuples",
+            "start": 962.08,
+            "end": 963.08,
+            "text": " Thank you and goodbye."
+        }
+    ],
+    "text": " Hello all my name is Krishnan and welcome to my YouTube channel. Today we will be continuing the discussion with respect to Python and in today's session we will be seeing different types of data structures like sets and then we will go ahead and understand dictionaries. After that we will understand nested dictionary and finally we will see what is tuple. Again guys these data structures are important when you are doing exploratory data analysis so you should have an idea about it. It is not necessary that you need to know all the inbuilt functions inside this. Definitely Google will be there to help you out but you should know how this particular data structure works. So to begin with if I want to create a set what is a set? A set is an unordered collection data type that is iterable, mutable and has no duplicate elements. This is one of the most important property guys. Python sets classes represent the mathematical notion of a set. This is based on the data structure known as hash table. I hope you know about hash table. I think in your engineering days you may have heard about it. So let us go ahead and try to see that how to create a set. So in order to create a set guys first of all you can create an empty set by using an inbuilt function called a set itself and over here you can see that I am printing this set underscore variable. It is basically giving me an empty set. What is that type? Type is basically a set type. Now let me just create. In order to create sets what you have to do is that you have to basically use flower braces. So suppose I write set underscore where and you just use a flower braces and you can provide any elements over here. So suppose I write 1, 2, 3, 4. Now over here I know this is other than my sets of elements of integer values. Suppose if I write 3 once again, if I execute it and if I try to see what this variable is set underscore where now you will be seeing that even though I have declared 5 numbers I just have 4 numbers. The reason is that as I said earlier that it does not have any duplicate elements. So whatever duplicate elements is present it will be just taken as one element. Let us see another example. In this particular set I have written movies like Avengers, Iron Man, Hitman and I am basically printing set underscore where and this is the type. You can see that that type is set and over here I have Iron Man, Avengers and Hitman. Now let us see some more inbuilt functions of set. Now inbuilt function of set first of all always remember before learning any inbuilt function see that how you can basically retrieve, how you can basically see the elements in the set and again this is basically called as indexing. I will write it as indexing again. If I write set of where of 0 it does not support indexing always remember that set does not support indexing. So instead if I write set of Avengers so this is not suscriptable also. So you cannot find out indexing in sets. If you want to retrieve the elements there will be different ways of retrieving it which I will be showing you. So you do not have any indexing things. So if I want to add elements inside this set there will be an inbuilt function called as add function. Here you will be adding the elements like hulk. Suppose I add hulk then if I see my set underscore where I can see that the hulk is basically added. So let me just execute this line because I am just playing with the movies inside this particular set so let me add hulk and here it is. Now apart from this let us go and see some more inbuilt function inside sets what are there. So if I write set underscore where dot tab you can see that there are a lot of functions like add, copy, difference, difference, update, discard, intersection, intersection, update. I hope you have heard of intersection and intersection update in maths if you have learned about sets you can basically find out you can do an union you can do an intersection in sets you can also do you can also find out difference between a set. So how to do all those things. So let us take an example. Suppose I have in my set one Avengers Iron Man and Hitman in my set two I have Avengers Iron Man, Hitman and Hulk. Now if I find out a difference difference basically means that all the common elements between these sets will get removed. So suppose if I write set two dot difference of set one that basically means set from set to I am removing all the elements that are present in set one. From here I will remove these three elements because you can see that these three are basically common in both the sets only the remaining thing that will be remaining is the Hulk. Now here you can see when I do dot difference it is not an update on set two that basically means if I if I go and see my set two again I will basically be finding all the elements like that but after this difference I need to update these values in my set two. So for that I have an inbuilt function called as dot difference underscore update and when I do this and if I see my print set two it is basically getting up and down. Now not only this guys they are lot of things. They are something called an intersection. So let me execute this and let me just go below. So here if I write set two dot intersection of set two. If I execute it here you can see that which are the common elements only that will be getting displayed but again it should be an update operation so what I can do is that I can basically write underscore update. Once I execute this this is got fixed and here it is you can basically see my set two which is basically giving Avengers, Hitman and Iron Man. And this is the intersection that you need to understand. Now this was all about sets I would please suggest you go and see other inbuilt function again you need not remember it Google is always there to help you out. Let us go ahead and try to see about dictionary. Now dictionary is a collection which is unordered and it is basically changeable it can be indexed. In short it has key value pairs. So in order to define a dictionary you just have to use empty braces. Now I have already told you in sets also use this kind of braces but inside this you have variables you have items assigned over there you have some items. Whereas in dictionary what you do is that you do not put items like this instead you will be putting the items somewhere like this like a key value pairs like car1 is equal to Audi, car2 is equal to BMW, car3 is colon is equal to Mercedes Benz. Now one thing observe in this case when you are writing dictionary over here and you are seeing type of dictionary is this right. So suppose I create one more variable which looks like set underscore example and inside this suppose I use the same curly braces and I am giving the element. So if I go and see the type of this set underscore X I go and see the type of this set underscore X EX so you can see that it is basically a set. So that is the basic difference in dictionary you have key value pairs whereas in set you just provide an element. Now after this what we do is that we will be creating a dictionary and this is a manual way of creating dictionaries. You also have an inbuilt function called as dict. So if you see over here I will give you an example. So if I write type of here you can see that it is a dictionary by this you are basically creating an empty dictionary. So here I have manually added some elements with key and value pairs inside the dictionary and the type of my underscore dict is basically dictionary itself. This always remember any data structures you want to learn make sure that first of all you try to find out whether it is indexing whether you can basically retrieve the data from that particular data structure with the help of indexing. In this case also you will be using indexing but here remember that the indexing will not be an index number like 0, 1, 2, 3 instead the indexing number will be your key names. So you have key names like car 1, car 2 and car 3. So when I write my underscore dict of car 1 which is my key value so once I execute it you can see that first of all let me just execute this. If you see over here you can see that I am able to find out odd because this is the key and car 1 is the key and odd is basically the value. Now similarly what we can do is that we can also write for loops. So we can find out for loops for additionaries. So I will write for x in my dictionary print x. So my dictionary by default when I am retrieving this value from here it is basically iterating through the keys. So when I do print x I am able to find out car 1, car 2 and car 3 which are my keys over here you can see. This is my key value pairs and from this these all are my keys car 1, car 2 and car 3. Now similarly what I will do is that let me see some more examples. Now here I have actually traversed towards the keys. Now here I will actually traverse towards to I mean through my values. So over here you can see that for x in my dictionary dot values values are nothing but all the values of this key pairs. All the values like odd, e, b, m, w, Mercedes Benz. So when I traverse through this and if I write print x you can see that I am getting printed as odd, e, b, m, w and Mercedes Benz. Similarly you can traverse through both key and value pairs. For that I have to use something called as dictionary dot items. In items you will basically be getting both key and the value name. So this is how it is getting displayed. We can also even update the key name with something else. So here it is. Here you can basically write see this. My underscore dictionary is called of car 4. So car 4 is basically my key which has not been written yet. But if I want to add a new key what I will do is that I will write my underscore dictionary car of 4 is equal to odd e 2.0. So this is my new car name. Now if I execute this and if I see my dictionary here a new element is getting added. Now one more thing after this. Suppose I add and I write the same key name like car 1. Suppose my same key name is car 1 and here I will basically be saying that is equal to a Maruti. I will just give another car. What will happen? So see guys keys is getting repeated over here. So if I go and see my underscore dictionary, my underscore dictionary, what it will be? You can see that this key value got replaced to Maruti. So the previous key value, the value that was present that has got overrated. Always remember that. So whenever you append with the same key some values that will get overrated over here. This is the basic understanding of the indexing in dictionaries. Remember guys most of the data sources that you will be using like MongoDB after you are loading some JSON data, you have to convert that into dictionaries because in MongoDB most of your data is actually stored in key value pairs. So it is very necessary that you understand these all operations with respect to dictionaries. Now the next thing is that I will try to understand what is nested dictionary. Now here you can see that my car 1 model I have basically given like a key value pair. This is my model name and this is my year. Model name and year, model name and year. Now what I am doing is that I am manually creating and I am saying that car 1 has this model, car 2 has this model, car 3 has this model. Now when I do this, when I do this, what is happening? This car type is basically becoming a dictionary and in this dictionary it is basically a nested dictionary because this is my first key name, inside this I have another key and this is finally my value and we should also know how to do the indexing to retrieve the value. Suppose I want to get this particular value 1960, okay, Mercedes 1960, I want this particular value so how do I retrieve it? So again we will be using indexing, so for using the indexing first of all I will go and capture this key value called as car 1. So let me just write it down. I am printing it car underscore type of car 1, so based on this key value this will be my value, the whole value will be this. But after this I want this 1960 as my value, so after that I will apply one more indexing where I will give another key which is Mercedes and here I am getting it as 1960. Similarly any nested dictionary, let it be how deep the nested dictionary may be, you will be able to just easily retrieve all the values with the help of indexing, that is most important thing to understand. Now similarly this was about dictionaries, I hope you got it guys, again there are lot of inbuilt functions inside dictionaries which you can basically, again you need not remember it guys, only understand indexing is the most important thing that you should know how indexing works, apart from that Google will always be there to help you out for different inbuilt functions. Now let us go and understand tuples. Now tuple is another very important thing guys, understand tuple is not mutable, once you have actually defined a tuple you cannot change the elements of a tuple, okay. So in this particular first statement if you want to create an empty tuple you are basically doing this and suppose I have defined one tuple over here, okay. So this is Krish, Nkur and John and remember whenever you want to define a tuple you have to use round places, okay, round opening and closing places. So here it is my tuple, if you want to and again as I said you any data structures you want to learn go and see that how an indexing works for this. So I am saying my tuple of zero it is basically showing us Krish, okay. Now understand what I told is that if I try to replace this value with something else, like I will write naik and that time it will give me an error saying that tuple does not support item assignment. Remember guys this is very important, this item name cannot be changed, the whole item can be changed, what I mean is that if I write like this and if I replace this whole tuple with something else, okay. So I will say hello world, okay. This will get replaced but the elements won't get replaced, the elements won't get replaced, you cannot support an item assignment, okay. You can completely change the whole list but not a single element, okay. So usually tuples you may be considering where it will be used. Guys remember tuple will basically be used in such programs, in such application where the definition of an item is required just for one time, okay. You cannot perform any operations on it, you can only replace that whole tuple in short. And by this you just have to invent function, one is the count, this will basically see that how many times crush is present, whatever name or whatever item you are basically writing. Similarly in index it will just give you the index number of that particular tuple element. So this was all about this video about dictionary, tuple, nested dictionary and sets. I hope you like this guys, again you need to practice, again this material is basically given in the GitHub. So I will see you all in the next video, it's something more interesting and I will continue the topic there itself. Thank you and goodbye."
+}

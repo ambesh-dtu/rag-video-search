@@ -1,0 +1,2015 @@
+{
+    "chunks": [
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 0.0,
+            "end": 3.48,
+            "text": " Hello all, my name is Krishnan, I can welcome to my YouTube channel."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 3.48,
+            "end": 6.16,
+            "text": " Today in this particular video, we'll be discussing about pandas."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 6.16,
+            "end": 9.32,
+            "text": " In the previous video, we have already discussed about NumPy."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 9.32,
+            "end": 11.16,
+            "text": " We understood various inbuilt functions."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 11.16,
+            "end": 15.4,
+            "text": " We understood how we can basically create a multi-dimensional arrays, let it be one dimension,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 15.4,
+            "end": 17.48,
+            "text": " two dimensions, many more things."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 17.48,
+            "end": 23.36,
+            "text": " Remember guys, NumPy and pandas are one of the backbone for exploratory data analysis."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 23.36,
+            "end": 27.8,
+            "text": " So it is very, very important to practice both these things very nicely."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 27.8,
+            "end": 30.04,
+            "text": " I want to deep dive and discuss about pandas."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 30.04,
+            "end": 34.160000000000004,
+            "text": " So I will be creating, there will be three parts of this particular video or probably"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 34.160000000000004,
+            "end": 37.32,
+            "text": " I can, if it is possible, I'll finish in two part."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 37.32,
+            "end": 42.64,
+            "text": " So in the first part, we'll understand what exactly is pandas library, what it does, what"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 42.64,
+            "end": 44.64,
+            "text": " is data frames, what is data sees."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 44.64,
+            "end": 50.64,
+            "text": " We also try to understand different types of operation in pandas."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 50.64,
+            "end": 53.64,
+            "text": " After understanding all these things, we'll see a lot of examples."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 54.64,
+            "end": 60.88,
+            "text": " We'll be trying to try to understand why we have to use basically pandas because understand"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 60.88,
+            "end": 68.08,
+            "text": " guys again, NumPy and pandas, it is must for exploratory data analysis."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 68.08,
+            "end": 70.6,
+            "text": " So you need to be very, very good at it."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 70.6,
+            "end": 71.6,
+            "text": " So let us begin."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 71.6,
+            "end": 72.6,
+            "text": " So what is pandas?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 72.6,
+            "end": 77.4,
+            "text": " Pandas is an open source, VHD license library providing high performance, easy to use data"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 77.4,
+            "end": 82.0,
+            "text": " structure and data analysis tool for Python programming languages."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 82.0,
+            "end": 87.08,
+            "text": " And many of the people, many everybody uses pandas extensively."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 87.08,
+            "end": 91.72,
+            "text": " So first of all, we'll try to understand how do we import the libraries of pandas."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 91.72,
+            "end": 94.76,
+            "text": " So first of all, we just have to write import pandas as PD."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 94.76,
+            "end": 96.56,
+            "text": " I'm giving an alliance called as PD."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 96.56,
+            "end": 99.2,
+            "text": " Similarly, I can import NumPy as anything."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 99.2,
+            "end": 103.08,
+            "text": " After this, let us first of all think what is this data frames."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 103.08,
+            "end": 108.08,
+            "text": " Guys, remember, have you seen any data set in machine learning language, in machine learning"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 108.08,
+            "end": 109.48,
+            "text": " or in deep learning?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 109.48,
+            "end": 113.72,
+            "text": " So suppose you will be basically given a CSV file or an Excel sheet where you will be"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 113.72,
+            "end": 117.76,
+            "text": " having different different features, you'll be having many rows, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 117.76,
+            "end": 123.60000000000001,
+            "text": " Now if I want to read that particular data, I can basically use pandas with this and pandas"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 123.60000000000001,
+            "end": 126.36,
+            "text": " will actually load that data."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 126.36,
+            "end": 129.72,
+            "text": " After loading that data, it gets usually converted into a data frame."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 129.72,
+            "end": 135.0,
+            "text": " So data frame is a combination of both columns and rows and it will basically show you a"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 135.0,
+            "end": 140.2,
+            "text": " representation format wherein how your data exactly looks like in the Excel sheet in the"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 140.2,
+            "end": 142.0,
+            "text": " same way it will be loaded."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 142.0,
+            "end": 146.72,
+            "text": " So I'll not be just directly loading the data set over here, but instead I'll be showing"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 146.72,
+            "end": 149.44,
+            "text": " you how these data frames can be created."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 149.44,
+            "end": 153.4,
+            "text": " So remember guys, for creating data frames, I have to use a data frame inbuilt function"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 153.4,
+            "end": 155.4,
+            "text": " which is called as PD.dataframe."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 155.4,
+            "end": 157.68,
+            "text": " And here you have to press shift tab."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 157.68,
+            "end": 162.48,
+            "text": " So once before before pressing shift tab, guys, make sure you import both pandas and"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 162.48,
+            "end": 163.48,
+            "text": " NumPy."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 163.48,
+            "end": 167.48,
+            "text": " Once it is imported, now you can just write PD.dataframe, okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 167.48,
+            "end": 169.07999999999998,
+            "text": " And you just press shift tab."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 169.07999999999998,
+            "end": 174.95999999999998,
+            "text": " Now in data frame, as I told you that it will have both the combination of columns and rows"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 174.95999999999998,
+            "end": 177.88,
+            "text": " and apart from that, it will also have the data inside it."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 177.88,
+            "end": 181.48,
+            "text": " So the first parameter is basically my data, what data I have to give."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 181.48,
+            "end": 186.83999999999997,
+            "text": " And again, this data will be in a two dimensional format because in Excel sheet, all the rows"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 186.83999999999997,
+            "end": 188.48,
+            "text": " and columns, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 188.48,
+            "end": 190.48,
+            "text": " It is basically in a two dimensional format."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 190.48,
+            "end": 194.76,
+            "text": " I am saying because the number of rows and the number of columns, that is the combination"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 194.76,
+            "end": 195.76,
+            "text": " of them."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 195.76,
+            "end": 197.35999999999999,
+            "text": " So data over here is given."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 197.35999999999999,
+            "end": 199.48,
+            "text": " The second thing is index, okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 199.48,
+            "end": 204.07999999999998,
+            "text": " So index value is nothing but what will be a row index values, okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 204.07999999999998,
+            "end": 208.12,
+            "text": " The third thing is column index and the data types that you can basically put."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 208.12,
+            "end": 212.0,
+            "text": " So over here, what I've done is that I've used np.arrange."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 212.0,
+            "end": 217.48,
+            "text": " This is basically a NumPy and I've told you if I want to select or if I want to randomly,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 217.48,
+            "end": 222.48,
+            "text": " sorry, if I want to create arrays with some values like I have given the range from 0"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 222.48,
+            "end": 227.07999999999998,
+            "text": " to 20 and I'm saying dot reshape to 5,4, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 227.07999999999998,
+            "end": 231.88,
+            "text": " When I do this, that basically means that whatever arrays basically created, it is getting created"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 231.88,
+            "end": 234.48,
+            "text": " with respect to two dimensional array, 5,4."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 234.48,
+            "end": 236.48,
+            "text": " The total number of elements is 20, okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 236.48,
+            "end": 238.95999999999998,
+            "text": " So 0 to 20 is nothing but 20 elements."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 238.95999999999998,
+            "end": 241.83999999999997,
+            "text": " And the second thing is that this is very important to understand."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 241.83999999999997,
+            "end": 244.07999999999998,
+            "text": " I told you the second parameter is index."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 244.08,
+            "end": 248.12,
+            "text": " Now over here, the index should be given based on the number of rows."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 248.12,
+            "end": 250.52,
+            "text": " So over here, number of rows is 5."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 250.52,
+            "end": 252.92000000000002,
+            "text": " So for 5 rows, I have to give 5 indexes."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 252.92000000000002,
+            "end": 258.36,
+            "text": " So I have row 1, row 2, row 3, row 4 and row 5, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 258.36,
+            "end": 261.32,
+            "text": " Similarly, the second value is basically my columns, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 261.32,
+            "end": 264.16,
+            "text": " So for columns, again, I have 4 values, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 264.16,
+            "end": 265.8,
+            "text": " So I have to specify 4 columns."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 265.8,
+            "end": 269.88,
+            "text": " So column 1, column 2, column 3 and column 4."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 269.88,
+            "end": 274.56,
+            "text": " These are the names of the columns that I have and these are the row indexes, the name"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 274.56,
+            "end": 276.04,
+            "text": " that I'll have."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 276.04,
+            "end": 279.92,
+            "text": " Column indexes and row indexes are necessary guys because this will help us to perform different"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 279.92,
+            "end": 284.0,
+            "text": " kind of indexing technique to retrieve the values that are present inside it."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 284.0,
+            "end": 287.8,
+            "text": " So this is pretty much simple and by this, as soon as I execute it, again, I'm saying"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 287.8,
+            "end": 290.08,
+            "text": " that you have to use pd.dataframe."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 290.08,
+            "end": 295.8,
+            "text": " The first element is basically your, you know, the number of elements, the data that you"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 295.8,
+            "end": 296.8,
+            "text": " want."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 296.92,
+            "end": 299.8,
+            "text": " After that, how many number of columns are there, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 299.8,
+            "end": 301.40000000000003,
+            "text": " How many number of rows are there?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 301.40000000000003,
+            "end": 304.52000000000004,
+            "text": " Based on that, you will select an index and the column."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 304.52000000000004,
+            "end": 308.6,
+            "text": " As soon as I execute it and see my df.head, you can see that this is how."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 308.6,
+            "end": 310.72,
+            "text": " Suppose this, consider this is my excel sheet, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 310.72,
+            "end": 316.32,
+            "text": " Now in excel sheet, what I'll do is that I will basically have data in this way only."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 316.32,
+            "end": 318.88,
+            "text": " I'll have column names, I'll have row indexes, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 318.88,
+            "end": 321.12,
+            "text": " I can also convert this into an excel sheet."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 321.12,
+            "end": 322.36,
+            "text": " There's an inbuilt function."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 322.36,
+            "end": 324.76,
+            "text": " What I'll do is that I'll just show you that inbuilt function."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 324.76,
+            "end": 338.44,
+            "text": " I can write df.to and df.pd.df.to.tsv."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 338.44,
+            "end": 339.64,
+            "text": " So this is the inbuilt function."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 339.64,
+            "end": 343.84,
+            "text": " I'll just write test1.csv."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 343.84,
+            "end": 345.88,
+            "text": " And once I execute it, this will get executed."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 345.88,
+            "end": 348.96,
+            "text": " If you want to see the file, just go and click on open."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 348.96,
+            "end": 350.8,
+            "text": " Here you will be seeing your test1 file."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 350.8,
+            "end": 353.71999999999997,
+            "text": " You can see over here the test1.csv is basically created."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 354.16,
+            "end": 356.64000000000004,
+            "text": " If you want to open it in a new tab, just open it."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 356.64000000000004,
+            "end": 358.44000000000005,
+            "text": " Here is all your data that you have."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 358.44000000000005,
+            "end": 359.04,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 359.04,
+            "end": 361.72,
+            "text": " So everything will be column rows separate."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 361.72,
+            "end": 365.12,
+            "text": " csv basically is comma separated by this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 365.12,
+            "end": 367.6,
+            "text": " Now this was about it, you know?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 367.6,
+            "end": 370.08000000000004,
+            "text": " And now let us go and try to see."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 370.08000000000004,
+            "end": 371.52000000000004,
+            "text": " We have discussed about data frames."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 371.52000000000004,
+            "end": 373.32000000000005,
+            "text": " Now you can create any type of data frames."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 373.32000000000005,
+            "end": 375.52000000000004,
+            "text": " Make sure you have to provide three important things."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 375.52000000000004,
+            "end": 380.92,
+            "text": " One is your data, one is your index name, and then your column name."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 380.92,
+            "end": 381.84000000000003,
+            "text": " Pretty much simple."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 381.84,
+            "end": 384.11999999999995,
+            "text": " Pretty much simple and easy itself."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 384.11999999999995,
+            "end": 384.35999999999996,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 384.35999999999996,
+            "end": 386.59999999999997,
+            "text": " Always make sure you learn in this particular way."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 386.59999999999997,
+            "end": 389.28,
+            "text": " Now if I want to access the elements, okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 389.28,
+            "end": 392.44,
+            "text": " So first of all, for accessing the elements, there are two ways."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 392.44,
+            "end": 394.32,
+            "text": " I'm just going to write the two ways."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 394.32,
+            "end": 397.08,
+            "text": " The first way is something like .log."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 397.08,
+            "end": 398.08,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 398.08,
+            "end": 401.35999999999996,
+            "text": " Second way is something like .ilog."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 401.35999999999996,
+            "end": 403.4,
+            "text": " Log basically means index location."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 403.4,
+            "end": 404.12,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 404.12,
+            "end": 409.44,
+            "text": " Log basically means the normal, you know, in short, you can basically say it is also"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 409.44,
+            "end": 412.8,
+            "text": " a type of, but here you'll be just focusing on your row indexes."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 412.8,
+            "end": 413.36,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 413.36,
+            "end": 417.44,
+            "text": " In index location, you'll be focusing on both row indexes and column indexes."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 417.44,
+            "end": 418.28,
+            "text": " Now let us see."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 418.28,
+            "end": 418.92,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 418.92,
+            "end": 423.84,
+            "text": " So I write def.log of row one."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 423.84,
+            "end": 424.76,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 424.76,
+            "end": 426.04,
+            "text": " Row one."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 426.04,
+            "end": 430.44,
+            "text": " As soon as I write this row one, that is basically that it is going to pick up this record because"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 430.44,
+            "end": 434.48,
+            "text": " this row is represented by this particular index that is row one."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 434.48,
+            "end": 435.0,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 435.0,
+            "end": 439.32,
+            "text": " So if I write def of log of row one, then if I execute it, you can see that I'm having"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 439.32,
+            "end": 443.12,
+            "text": " the value of column one is equal to zero, column two is equal to one, column three,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 443.12,
+            "end": 444.52,
+            "text": " column four."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 444.52,
+            "end": 447.71999999999997,
+            "text": " I go and see the type of this value."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 447.71999999999997,
+            "end": 449.88,
+            "text": " Let us see the type of this value."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 449.88,
+            "end": 452.32,
+            "text": " You can see that it is a series."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 452.32,
+            "end": 454.36,
+            "text": " Very important thing to understand."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 454.36,
+            "end": 458.44,
+            "text": " Because I told you that we'll be discussing about data frames and then data series."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 458.44,
+            "end": 462.32,
+            "text": " Now data frames is the combination of many, many columns."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 462.32,
+            "end": 465.2,
+            "text": " And it will be the combination of both many columns and many rows."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 465.2,
+            "end": 470.08,
+            "text": " At least it should be greater than one column and it should be greater than one row."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 470.08,
+            "end": 470.28,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 470.28,
+            "end": 474.8,
+            "text": " So if I just take the combination of this, suppose I am considering only this many elements."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 474.8,
+            "end": 475.68,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 475.68,
+            "end": 477.2,
+            "text": " But I have multiple columns over here."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 477.2,
+            "end": 479.56,
+            "text": " So this will be considered as a data frame."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 479.56,
+            "end": 480.0,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 480.0,
+            "end": 483.56,
+            "text": " Suppose, sorry, it should not be just here."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 483.56,
+            "end": 488.91999999999996,
+            "text": " It should be at least more than one row and it should be more than one column."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 488.91999999999996,
+            "end": 494.2,
+            "text": " Now suppose if I just consider this example, suppose if I just pick up this elements and"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 494.2,
+            "end": 497.2,
+            "text": " just consider an example, this will basically be a series."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 497.2,
+            "end": 500.32,
+            "text": " Series can either be one row or it can be one column."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 500.32,
+            "end": 500.92,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 500.92,
+            "end": 503.08,
+            "text": " Any one column or any one row."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 503.08,
+            "end": 507.68,
+            "text": " So when you have that, you are basically going to consider it as series."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 507.68,
+            "end": 512.4399999999999,
+            "text": " So because if I just show you what is the shape of this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 512.4399999999999,
+            "end": 514.3199999999999,
+            "text": " Shape will not be present over here."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 514.3199999999999,
+            "end": 517.08,
+            "text": " So, pardon, we have to basically convert into an array."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 517.08,
+            "end": 519.68,
+            "text": " So I will be showing how to convert into an array."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 519.68,
+            "end": 524.08,
+            "text": " So this in short, I am just retrieving one row."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 524.1600000000001,
+            "end": 525.64,
+            "text": " I am getting this kind of series."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 525.64,
+            "end": 526.2,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 526.2,
+            "end": 530.0400000000001,
+            "text": " But if I have more than one row, if I have more than one column, I am going to basically"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 530.0400000000001,
+            "end": 531.88,
+            "text": " get a data frame."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 531.88,
+            "end": 533.4000000000001,
+            "text": " Always remember that."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 533.4000000000001,
+            "end": 533.6,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 533.6,
+            "end": 535.2,
+            "text": " And I am going to show you an example for that."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 535.2,
+            "end": 536.36,
+            "text": " So don't worry."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 536.36,
+            "end": 539.64,
+            "text": " So let us go ahead and try to use iLock now."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 539.64,
+            "end": 539.88,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 539.88,
+            "end": 541.4000000000001,
+            "text": " First we have checked with lock."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 541.4000000000001,
+            "end": 543.2800000000001,
+            "text": " Now I will go to use iLock."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 543.2800000000001,
+            "end": 546.08,
+            "text": " In iLock also, if you remember Nampa arrays, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 546.08,
+            "end": 547.72,
+            "text": " Similarly, this will also work."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 547.72,
+            "end": 550.24,
+            "text": " The left hand side, you will be basically giving your rows."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 550.24,
+            "end": 552.8000000000001,
+            "text": " The right hand side, you will be basically giving your column indexes."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 552.8000000000001,
+            "end": 553.12,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 553.16,
+            "end": 554.88,
+            "text": " The row indexes and column indexes."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 554.88,
+            "end": 558.76,
+            "text": " So once I execute over here, this column basically means all the rows and all the columns."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 558.76,
+            "end": 560.24,
+            "text": " Always remember this thing."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 560.24,
+            "end": 564.08,
+            "text": " But one thing that you need to remember, guys, one thing, very, very important thing that"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 564.08,
+            "end": 565.6,
+            "text": " you need to remember now."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 565.6,
+            "end": 569.76,
+            "text": " Suppose I just want two column, two rows, suppose."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 569.76,
+            "end": 571.4,
+            "text": " So over here, I am just want two rows."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 571.4,
+            "end": 574.68,
+            "text": " So for getting the two rows, I can write zero column three."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 574.68,
+            "end": 577.52,
+            "text": " Because I write zero column three, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 577.52,
+            "end": 582.12,
+            "text": " And if you want just the first two columns, that also we can do."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 582.12,
+            "end": 584.24,
+            "text": " We will write zero column two."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 584.24,
+            "end": 584.92,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 584.92,
+            "end": 585.84,
+            "text": " I execute it."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 585.84,
+            "end": 589.6,
+            "text": " You can see that I have got the first three rows."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 589.6,
+            "end": 594.72,
+            "text": " If you want, you know, only two rows, you can basically take it as zero because I just"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 594.72,
+            "end": 597.5600000000001,
+            "text": " forgot every indexes starts from zero."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 597.5600000000001,
+            "end": 600.2,
+            "text": " And one more difference, one very important point for you guys."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 600.2,
+            "end": 604.44,
+            "text": " In R, the R programming language, the indexes starts from one."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 604.44,
+            "end": 607.24,
+            "text": " Python programming language is the index starts from zero."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 607.24,
+            "end": 607.6,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 607.6,
+            "end": 610.0,
+            "text": " Very important thing to understand."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 610.08,
+            "end": 612.56,
+            "text": " I go and see the type of this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 612.56,
+            "end": 614.8,
+            "text": " Can anybody guess what will be the type?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 614.8,
+            "end": 616.92,
+            "text": " It will basically be a data frame."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 616.92,
+            "end": 621.04,
+            "text": " Because now here I have at least more than one row, than at least more than one column,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 621.04,
+            "end": 622.04,
+            "text": " right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 622.04,
+            "end": 624.8,
+            "text": " That combination is basically creating a data frame."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 624.8,
+            "end": 632.72,
+            "text": " But just understand that if I had just one, where here it is, and if I go and see the"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 632.72,
+            "end": 639.76,
+            "text": " type of this, you can see that this is also a data frame."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 640.52,
+            "end": 644.68,
+            "text": " I'm getting this as a data frame because I have two rows over here and it is getting"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 644.68,
+            "end": 647.68,
+            "text": " represented in this particular format."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 647.68,
+            "end": 649.28,
+            "text": " So always remember this thing also."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 649.28,
+            "end": 651.08,
+            "text": " Again, you may get confused with this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 651.08,
+            "end": 651.68,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 651.68,
+            "end": 655.64,
+            "text": " So in the previous stage, you could see that I was getting this values."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 655.64,
+            "end": 656.4,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 656.4,
+            "end": 660.4,
+            "text": " I did not get any, any, any column indexes over here."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 660.4,
+            "end": 662.56,
+            "text": " It is just considering it as a series."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 662.56,
+            "end": 663.2,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 663.2,
+            "end": 665.0,
+            "text": " Very important to understand."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 665.0,
+            "end": 669.0,
+            "text": " Always understand because again, you may be getting confused guys by thinking that,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 669.0,
+            "end": 672.64,
+            "text": " okay, I have just row one and row two, and I just have this column one over here."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 672.64,
+            "end": 674.64,
+            "text": " You can see I don't have any column name over here."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 674.64,
+            "end": 677.52,
+            "text": " My column name is represented as my row indexes over here."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 677.52,
+            "end": 679.44,
+            "text": " So it is being considered as a series."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 679.44,
+            "end": 682.12,
+            "text": " In short, it is just taking as one line of things."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 682.12,
+            "end": 682.36,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 682.36,
+            "end": 683.64,
+            "text": " One line of things."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 683.64,
+            "end": 685.48,
+            "text": " So this is pretty much simple."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 685.48,
+            "end": 689.0,
+            "text": " Let us try to just make it as zero."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 689.0,
+            "end": 694.12,
+            "text": " Now you see if I make it just as zero, I'm just considering one first."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 694.12,
+            "end": 697.32,
+            "text": " Now if I, if I'm getting this value row one and row, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 697.32,
+            "end": 700.6,
+            "text": " If I go and see the type, this will now be treated as a series."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 700.6,
+            "end": 704.96,
+            "text": " Now just remember guys, if I have at least more than one column, what will happen?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 704.96,
+            "end": 709.0400000000001,
+            "text": " If I have at least more than one column like this, it will become a data frame."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 709.0400000000001,
+            "end": 713.6800000000001,
+            "text": " Now let us go ahead and take up some more elements from the column two."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 713.6800000000001,
+            "end": 714.24,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 714.24,
+            "end": 717.0400000000001,
+            "text": " I've just written df.iLog column one column."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 717.0400000000001,
+            "end": 719.08,
+            "text": " So here you can see that I'm getting this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 719.08,
+            "end": 722.32,
+            "text": " I've skipped the column one and I'm getting all the remaining details."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 722.32,
+            "end": 724.8800000000001,
+            "text": " And again, you can try this any number of times."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 724.88,
+            "end": 727.72,
+            "text": " Now I want to show you a very important property guys."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 727.72,
+            "end": 731.32,
+            "text": " Now data frames can also be converted into an arrays."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 731.32,
+            "end": 735.52,
+            "text": " In short, if you are converting that into arrays, it is going to just skip the column"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 735.52,
+            "end": 737.8,
+            "text": " name or column indexes and the row indexes."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 737.8,
+            "end": 741.24,
+            "text": " So this is how you can convert data frames into array."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 741.24,
+            "end": 745.04,
+            "text": " So you just have to write df.iLog column one column dot values."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 745.04,
+            "end": 745.24,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 745.24,
+            "end": 750.0,
+            "text": " So once you execute this dot values is basically converting these all values into"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 750.0,
+            "end": 750.48,
+            "text": " an array."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 750.48,
+            "end": 751.12,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 751.12,
+            "end": 755.04,
+            "text": " And this we will also be doing when we'll be doing our machine learning algorithms."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 755.04,
+            "end": 758.68,
+            "text": " So once I execute it, you can see over here, I'm getting all this particular value."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 758.68,
+            "end": 759.12,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 759.12,
+            "end": 761.36,
+            "text": " And this in short is showing us an array."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 761.36,
+            "end": 764.04,
+            "text": " And you can also see the dot shape of this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 766.64,
+            "end": 768.48,
+            "text": " It should not be like this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 768.48,
+            "end": 769.6,
+            "text": " Instead it should be like this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 771.32,
+            "end": 773.76,
+            "text": " Let's see why it is taking so much of time to execute."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 773.76,
+            "end": 774.28,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 775.6,
+            "end": 778.4,
+            "text": " Now you can see over here dot shape, I'm getting 5,3."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 778.4,
+            "end": 778.8,
+            "text": " Right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 778.8,
+            "end": 781.08,
+            "text": " If you want to again see the value, this is like 5,3."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 781.08,
+            "end": 782.5600000000001,
+            "text": " 5 rows and 3 columns."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 782.5600000000001,
+            "end": 788.12,
+            "text": " Now one more very important thing that there are some operations that you should be very,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 788.12,
+            "end": 791.72,
+            "text": " very familiar with whenever you're working with data frames."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 791.72,
+            "end": 792.2800000000001,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 792.2800000000001,
+            "end": 796.0,
+            "text": " So first of all, the first value, first thing that you should be very,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 796.0,
+            "end": 799.5200000000001,
+            "text": " very familiar with is that how to check the null condition."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 799.5200000000001,
+            "end": 802.84,
+            "text": " And I'll be discussing a lot about this as we go ahead with different,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 802.84,
+            "end": 804.1600000000001,
+            "text": " different operations."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 804.1600000000001,
+            "end": 806.88,
+            "text": " I want to make you familiar with some of the end build function."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 806.88,
+            "end": 815.32,
+            "text": " If I write df.isNull, and if I say dot sum, I execute it, you can see that."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 815.32,
+            "end": 818.72,
+            "text": " It is basically saying that, okay, in column one you have zero null values,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 818.72,
+            "end": 823.36,
+            "text": " in column two you have zero null values, in column three and column four also you have zero null values."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 823.36,
+            "end": 823.88,
+            "text": " Okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 823.88,
+            "end": 828.96,
+            "text": " So this is one of the most important code I think many people will be using as soon as"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 828.96,
+            "end": 833.72,
+            "text": " you load a data set, because this is the first thing that you need to check in any data frames."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 833.72,
+            "end": 837.08,
+            "text": " Then after that, you can also use dot value counts."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 837.08,
+            "end": 842.36,
+            "text": " Now dot value counts, suppose if I use df.head, okay, so this is my df."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 842.36,
+            "end": 846.08,
+            "text": " I want to find out, suppose in my column one I have categorical features."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 846.08,
+            "end": 850.1600000000001,
+            "text": " I want to find out how many unique categories I have."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 850.1600000000001,
+            "end": 853.44,
+            "text": " So in that case, I can basically use dot value underscore counts."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 853.44,
+            "end": 859.52,
+            "text": " And this will actually give us like, okay, two l is present one time, four is present one time,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 859.52,
+            "end": 861.64,
+            "text": " this is present one time like this, okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 861.64,
+            "end": 866.1999999999999,
+            "text": " And there is also a unique function, I guess."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 866.1999999999999,
+            "end": 868.12,
+            "text": " So there is something called as unique."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 871.0,
+            "end": 875.6,
+            "text": " Here you can basically see that it took a little bit of time to execute, but I don't know why."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 875.6,
+            "end": 877.3199999999999,
+            "text": " How many unique values are there?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 877.3199999999999,
+            "end": 881.64,
+            "text": " It is basically shown if any value is repeated, it will not show you that value."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 881.64,
+            "end": 884.96,
+            "text": " It will just capture the uniqueness in this particular state, okay?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 884.96,
+            "end": 887.6,
+            "text": " So in this particular column in chat."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 887.6,
+            "end": 890.04,
+            "text": " So this is how it is done."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 890.04,
+            "end": 895.76,
+            "text": " One more thing about indexing guys, I just showed you with the help of lock and iLock, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 895.76,
+            "end": 898.7199999999999,
+            "text": " Apart from that, you can also call the column name directly."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 898.7199999999999,
+            "end": 906.48,
+            "text": " Suppose if I want to know the column three data frame, so I can just write column three over here,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 906.48,
+            "end": 908.0799999999999,
+            "text": " and I'll be getting it."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 908.0799999999999,
+            "end": 912.8,
+            "text": " And remember this type is series."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 914.8,
+            "end": 916.16,
+            "text": " But I just want one column, right?"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 916.16,
+            "end": 917.52,
+            "text": " I can also specify two columns."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 918.48,
+            "end": 922.4,
+            "text": " If I want to specify two columns, I'll just write something like this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 922.4,
+            "end": 925.1999999999999,
+            "text": " So I'll write column three, your comma."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 929.6,
+            "end": 931.92,
+            "text": " It is giving me an error in this case."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 931.92,
+            "end": 934.0,
+            "text": " Apologies for that."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 934.0,
+            "end": 939.28,
+            "text": " But yes, if you have multiple columns, you basically have to create a list."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 940.96,
+            "end": 942.0799999999999,
+            "text": " This will work."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 942.0799999999999,
+            "end": 943.4399999999999,
+            "text": " Definitely this will work."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 943.4399999999999,
+            "end": 947.48,
+            "text": " I'm not going to edit this again, guys, because I want you to see what all mistakes we do."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 948.48,
+            "end": 949.76,
+            "text": " This is also not working."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 949.76,
+            "end": 953.0799999999999,
+            "text": " So I guess we probably have to use iLock."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 953.0799999999999,
+            "end": 955.6,
+            "text": " Okay, column four is not in the index."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 955.6,
+            "end": 959.84,
+            "text": " Okay, so my column name is written like this."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 959.84,
+            "end": 965.52,
+            "text": " What I'll do is that I'll go and copy and paste it over here."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 965.52,
+            "end": 968.16,
+            "text": " Now you can see that I'm able to get two columns."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 968.16,
+            "end": 972.0799999999999,
+            "text": " If I want to provide multiple column names, you just have to put it inside a list."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 972.0799999999999,
+            "end": 973.8,
+            "text": " It will definitely work."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 974.68,
+            "end": 976.5999999999999,
+            "text": " I hope we are done till here, guys."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 976.5999999999999,
+            "end": 977.0799999999999,
+            "text": " It's okay."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 977.0799999999999,
+            "end": 982.12,
+            "text": " We'll continue this session in my next part, where I'm going to discuss more important things"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 982.12,
+            "end": 982.92,
+            "text": " as we go ahead."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 982.92,
+            "end": 986.28,
+            "text": " We are going to discuss some inbuilt functions like info, describe."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 988.12,
+            "end": 991.24,
+            "text": " And apart from that, we'll also discuss correlation."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 991.24,
+            "end": 992.52,
+            "text": " All the other things are there."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 992.52,
+            "end": 997.0799999999999,
+            "text": " So that will be discussing in the part two, how to read the data sets from CSV file,"
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 997.7199999999999,
+            "end": 999.7199999999999,
+            "text": " from different sources also."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 999.7199999999999,
+            "end": 1001.64,
+            "text": " So I hope you like this particular video."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 1001.64,
+            "end": 1003.8,
+            "text": " Please do like this video if you like it."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 1003.8,
+            "end": 1006.04,
+            "text": " And please do subscribe to the channel if you have not already done."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 1006.04,
+            "end": 1007.0,
+            "text": " I'll see you all in the next video."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 1007.0,
+            "end": 1007.8,
+            "text": " Have a great day."
+        },
+        {
+            "title": "Tutorial 5- Pandas, Data Frame and Data Series Part-1",
+            "start": 1007.8,
+            "end": 1007.96,
+            "text": " Thank you."
+        }
+    ],
+    "text": " Hello all, my name is Krishnan, I can welcome to my YouTube channel. Today in this particular video, we'll be discussing about pandas. In the previous video, we have already discussed about NumPy. We understood various inbuilt functions. We understood how we can basically create a multi-dimensional arrays, let it be one dimension, two dimensions, many more things. Remember guys, NumPy and pandas are one of the backbone for exploratory data analysis. So it is very, very important to practice both these things very nicely. I want to deep dive and discuss about pandas. So I will be creating, there will be three parts of this particular video or probably I can, if it is possible, I'll finish in two part. So in the first part, we'll understand what exactly is pandas library, what it does, what is data frames, what is data sees. We also try to understand different types of operation in pandas. After understanding all these things, we'll see a lot of examples. We'll be trying to try to understand why we have to use basically pandas because understand guys again, NumPy and pandas, it is must for exploratory data analysis. So you need to be very, very good at it. So let us begin. So what is pandas? Pandas is an open source, VHD license library providing high performance, easy to use data structure and data analysis tool for Python programming languages. And many of the people, many everybody uses pandas extensively. So first of all, we'll try to understand how do we import the libraries of pandas. So first of all, we just have to write import pandas as PD. I'm giving an alliance called as PD. Similarly, I can import NumPy as anything. After this, let us first of all think what is this data frames. Guys, remember, have you seen any data set in machine learning language, in machine learning or in deep learning? So suppose you will be basically given a CSV file or an Excel sheet where you will be having different different features, you'll be having many rows, right? Now if I want to read that particular data, I can basically use pandas with this and pandas will actually load that data. After loading that data, it gets usually converted into a data frame. So data frame is a combination of both columns and rows and it will basically show you a representation format wherein how your data exactly looks like in the Excel sheet in the same way it will be loaded. So I'll not be just directly loading the data set over here, but instead I'll be showing you how these data frames can be created. So remember guys, for creating data frames, I have to use a data frame inbuilt function which is called as PD.dataframe. And here you have to press shift tab. So once before before pressing shift tab, guys, make sure you import both pandas and NumPy. Once it is imported, now you can just write PD.dataframe, okay? And you just press shift tab. Now in data frame, as I told you that it will have both the combination of columns and rows and apart from that, it will also have the data inside it. So the first parameter is basically my data, what data I have to give. And again, this data will be in a two dimensional format because in Excel sheet, all the rows and columns, right? It is basically in a two dimensional format. I am saying because the number of rows and the number of columns, that is the combination of them. So data over here is given. The second thing is index, okay? So index value is nothing but what will be a row index values, okay? The third thing is column index and the data types that you can basically put. So over here, what I've done is that I've used np.arrange. This is basically a NumPy and I've told you if I want to select or if I want to randomly, sorry, if I want to create arrays with some values like I have given the range from 0 to 20 and I'm saying dot reshape to 5,4, right? When I do this, that basically means that whatever arrays basically created, it is getting created with respect to two dimensional array, 5,4. The total number of elements is 20, okay? So 0 to 20 is nothing but 20 elements. And the second thing is that this is very important to understand. I told you the second parameter is index. Now over here, the index should be given based on the number of rows. So over here, number of rows is 5. So for 5 rows, I have to give 5 indexes. So I have row 1, row 2, row 3, row 4 and row 5, right? Similarly, the second value is basically my columns, right? So for columns, again, I have 4 values, right? So I have to specify 4 columns. So column 1, column 2, column 3 and column 4. These are the names of the columns that I have and these are the row indexes, the name that I'll have. Column indexes and row indexes are necessary guys because this will help us to perform different kind of indexing technique to retrieve the values that are present inside it. So this is pretty much simple and by this, as soon as I execute it, again, I'm saying that you have to use pd.dataframe. The first element is basically your, you know, the number of elements, the data that you want. After that, how many number of columns are there, right? How many number of rows are there? Based on that, you will select an index and the column. As soon as I execute it and see my df.head, you can see that this is how. Suppose this, consider this is my excel sheet, right? Now in excel sheet, what I'll do is that I will basically have data in this way only. I'll have column names, I'll have row indexes, right? I can also convert this into an excel sheet. There's an inbuilt function. What I'll do is that I'll just show you that inbuilt function. I can write df.to and df.pd.df.to.tsv. So this is the inbuilt function. I'll just write test1.csv. And once I execute it, this will get executed. If you want to see the file, just go and click on open. Here you will be seeing your test1 file. You can see over here the test1.csv is basically created. If you want to open it in a new tab, just open it. Here is all your data that you have. Okay? So everything will be column rows separate. csv basically is comma separated by this. Now this was about it, you know? And now let us go and try to see. We have discussed about data frames. Now you can create any type of data frames. Make sure you have to provide three important things. One is your data, one is your index name, and then your column name. Pretty much simple. Pretty much simple and easy itself. Okay? Always make sure you learn in this particular way. Now if I want to access the elements, okay? So first of all, for accessing the elements, there are two ways. I'm just going to write the two ways. The first way is something like .log. Okay? Second way is something like .ilog. Log basically means index location. Okay? Log basically means the normal, you know, in short, you can basically say it is also a type of, but here you'll be just focusing on your row indexes. Okay? In index location, you'll be focusing on both row indexes and column indexes. Now let us see. Okay? So I write def.log of row one. Okay? Row one. As soon as I write this row one, that is basically that it is going to pick up this record because this row is represented by this particular index that is row one. Okay? So if I write def of log of row one, then if I execute it, you can see that I'm having the value of column one is equal to zero, column two is equal to one, column three, column four. I go and see the type of this value. Let us see the type of this value. You can see that it is a series. Very important thing to understand. Because I told you that we'll be discussing about data frames and then data series. Now data frames is the combination of many, many columns. And it will be the combination of both many columns and many rows. At least it should be greater than one column and it should be greater than one row. Okay? So if I just take the combination of this, suppose I am considering only this many elements. Okay? But I have multiple columns over here. So this will be considered as a data frame. Okay? Suppose, sorry, it should not be just here. It should be at least more than one row and it should be more than one column. Now suppose if I just consider this example, suppose if I just pick up this elements and just consider an example, this will basically be a series. Series can either be one row or it can be one column. Okay? Any one column or any one row. So when you have that, you are basically going to consider it as series. So because if I just show you what is the shape of this. Shape will not be present over here. So, pardon, we have to basically convert into an array. So I will be showing how to convert into an array. So this in short, I am just retrieving one row. I am getting this kind of series. Okay? But if I have more than one row, if I have more than one column, I am going to basically get a data frame. Always remember that. Okay? And I am going to show you an example for that. So don't worry. So let us go ahead and try to use iLock now. Okay? First we have checked with lock. Now I will go to use iLock. In iLock also, if you remember Nampa arrays, right? Similarly, this will also work. The left hand side, you will be basically giving your rows. The right hand side, you will be basically giving your column indexes. Okay? The row indexes and column indexes. So once I execute over here, this column basically means all the rows and all the columns. Always remember this thing. But one thing that you need to remember, guys, one thing, very, very important thing that you need to remember now. Suppose I just want two column, two rows, suppose. So over here, I am just want two rows. So for getting the two rows, I can write zero column three. Because I write zero column three, right? And if you want just the first two columns, that also we can do. We will write zero column two. Okay? I execute it. You can see that I have got the first three rows. If you want, you know, only two rows, you can basically take it as zero because I just forgot every indexes starts from zero. And one more difference, one very important point for you guys. In R, the R programming language, the indexes starts from one. Python programming language is the index starts from zero. Okay? Very important thing to understand. I go and see the type of this. Can anybody guess what will be the type? It will basically be a data frame. Because now here I have at least more than one row, than at least more than one column, right? That combination is basically creating a data frame. But just understand that if I had just one, where here it is, and if I go and see the type of this, you can see that this is also a data frame. I'm getting this as a data frame because I have two rows over here and it is getting represented in this particular format. So always remember this thing also. Again, you may get confused with this. Okay? So in the previous stage, you could see that I was getting this values. Okay? I did not get any, any, any column indexes over here. It is just considering it as a series. Okay? Very important to understand. Always understand because again, you may be getting confused guys by thinking that, okay, I have just row one and row two, and I just have this column one over here. You can see I don't have any column name over here. My column name is represented as my row indexes over here. So it is being considered as a series. In short, it is just taking as one line of things. Okay? One line of things. So this is pretty much simple. Let us try to just make it as zero. Now you see if I make it just as zero, I'm just considering one first. Now if I, if I'm getting this value row one and row, right? If I go and see the type, this will now be treated as a series. Now just remember guys, if I have at least more than one column, what will happen? If I have at least more than one column like this, it will become a data frame. Now let us go ahead and take up some more elements from the column two. Okay? I've just written df.iLog column one column. So here you can see that I'm getting this. I've skipped the column one and I'm getting all the remaining details. And again, you can try this any number of times. Now I want to show you a very important property guys. Now data frames can also be converted into an arrays. In short, if you are converting that into arrays, it is going to just skip the column name or column indexes and the row indexes. So this is how you can convert data frames into array. So you just have to write df.iLog column one column dot values. Okay? So once you execute this dot values is basically converting these all values into an array. Okay? And this we will also be doing when we'll be doing our machine learning algorithms. So once I execute it, you can see over here, I'm getting all this particular value. Okay? And this in short is showing us an array. And you can also see the dot shape of this. It should not be like this. Instead it should be like this. Let's see why it is taking so much of time to execute. Okay? Now you can see over here dot shape, I'm getting 5,3. Right? If you want to again see the value, this is like 5,3. 5 rows and 3 columns. Now one more very important thing that there are some operations that you should be very, very familiar with whenever you're working with data frames. Okay? So first of all, the first value, first thing that you should be very, very familiar with is that how to check the null condition. And I'll be discussing a lot about this as we go ahead with different, different operations. I want to make you familiar with some of the end build function. If I write df.isNull, and if I say dot sum, I execute it, you can see that. It is basically saying that, okay, in column one you have zero null values, in column two you have zero null values, in column three and column four also you have zero null values. Okay? So this is one of the most important code I think many people will be using as soon as you load a data set, because this is the first thing that you need to check in any data frames. Then after that, you can also use dot value counts. Now dot value counts, suppose if I use df.head, okay, so this is my df. I want to find out, suppose in my column one I have categorical features. I want to find out how many unique categories I have. So in that case, I can basically use dot value underscore counts. And this will actually give us like, okay, two l is present one time, four is present one time, this is present one time like this, okay? And there is also a unique function, I guess. So there is something called as unique. Here you can basically see that it took a little bit of time to execute, but I don't know why. How many unique values are there? It is basically shown if any value is repeated, it will not show you that value. It will just capture the uniqueness in this particular state, okay? So in this particular column in chat. So this is how it is done. One more thing about indexing guys, I just showed you with the help of lock and iLock, right? Apart from that, you can also call the column name directly. Suppose if I want to know the column three data frame, so I can just write column three over here, and I'll be getting it. And remember this type is series. But I just want one column, right? I can also specify two columns. If I want to specify two columns, I'll just write something like this. So I'll write column three, your comma. It is giving me an error in this case. Apologies for that. But yes, if you have multiple columns, you basically have to create a list. This will work. Definitely this will work. I'm not going to edit this again, guys, because I want you to see what all mistakes we do. This is also not working. So I guess we probably have to use iLock. Okay, column four is not in the index. Okay, so my column name is written like this. What I'll do is that I'll go and copy and paste it over here. Now you can see that I'm able to get two columns. If I want to provide multiple column names, you just have to put it inside a list. It will definitely work. I hope we are done till here, guys. It's okay. We'll continue this session in my next part, where I'm going to discuss more important things as we go ahead. We are going to discuss some inbuilt functions like info, describe. And apart from that, we'll also discuss correlation. All the other things are there. So that will be discussing in the part two, how to read the data sets from CSV file, from different sources also. So I hope you like this particular video. Please do like this video if you like it. And please do subscribe to the channel if you have not already done. I'll see you all in the next video. Have a great day. Thank you."
+}

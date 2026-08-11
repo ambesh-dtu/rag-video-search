@@ -1,0 +1,20 @@
+While the provided video snippets don't list out every individual NumPy function one by one, they give a clear introduction to how NumPy's inbuilt functions work, why they are so efficient, and how to start using them in Python.
+
+Here is a breakdown of where and how much this content is taught in your course videos:
+
+### 1. **Tutorial 4 - Numpy and Inbuilt Functions Tutorial**
+* **Timestamp: 0:00 – 1:17 (0.0s to 77.48s)**
+  * **What is taught:** This section introduces the NumPy library and explains that it provides multi-dimensional array objects equipped with many inbuilt functions for array operations (such as multiplying two arrays). It also highlights that NumPy is extremely fast because it has underlying **C and C++ bindings**, making array operations execute very quickly during exploratory data analysis and machine learning tasks.
+* **Timestamp: 2:36 – 3:06 (156.24s to 186.08s)**
+  * **What is taught:** This clip shows how to import NumPy using the alias `np` (`import numpy as np`) and demonstrates that any inbuilt function or operation in NumPy is called using this `np` alias. It also introduces converting standard Python structures (like lists) into NumPy arrays.
+
+---
+
+### 2. **Tutorial 1 - Anaconda Installation and Python Basics**
+* **Timestamp: 17:15 – 17:37 (1035.76s to 1057.0s)**
+  * **What is taught:** This section briefly contrasts standard Python inbuilt functions (such as `len()`) with library-specific functions.
+
+---
+
+### 💡 Recommendation:
+To get started with NumPy functions, head over to **"Tutorial 4 - Numpy and Inbuilt Functions Tutorial"** starting right at **0:00 up to 3:06**. This will give you a solid foundation on how to import the library, why these functions perform so fast, and how to invoke array operations using the `np` alias!

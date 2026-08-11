@@ -1,0 +1,4 @@
+.env
+embeddings.joblib
+embeddings_merged.joblib
+__pycache__/
